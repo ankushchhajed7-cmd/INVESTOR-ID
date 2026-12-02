@@ -101,6 +101,56 @@
       "manualCloses": 0,
       "dataTillIST": "21:29",
       "stale": false
+    },
+    "2026-11-28": {
+      "maxDD": 0.0,
+      "pct": 0.0,
+      "eqLow": 12287.46,
+      "closedPL": 0.0,
+      "baskets": 0,
+      "manualCloses": 0,
+      "dataTillIST": "23:53",
+      "stale": false
+    },
+    "2026-11-29": {
+      "maxDD": 0.0,
+      "pct": 0.0,
+      "eqLow": 12287.46,
+      "closedPL": 0.0,
+      "baskets": 0,
+      "manualCloses": 0,
+      "dataTillIST": "23:52",
+      "stale": false
+    },
+    "2026-11-30": {
+      "maxDD": 134.25,
+      "pct": 1.09,
+      "eqLow": 12174.04,
+      "closedPL": 193.9,
+      "baskets": 17,
+      "manualCloses": 0,
+      "dataTillIST": "23:48",
+      "stale": false
+    },
+    "2026-12-01": {
+      "maxDD": 82.14,
+      "pct": 0.65,
+      "eqLow": 12432.85,
+      "closedPL": 196.37,
+      "baskets": 11,
+      "manualCloses": 4,
+      "dataTillIST": "23:54",
+      "stale": false
+    },
+    "2026-12-02": {
+      "maxDD": 335.04,
+      "pct": 2.64,
+      "eqLow": 12363.14,
+      "closedPL": 133.26,
+      "baskets": 18,
+      "manualCloses": 6,
+      "dataTillIST": "21:36",
+      "stale": false
     }
   },
   "total": {
