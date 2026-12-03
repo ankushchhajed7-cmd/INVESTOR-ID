@@ -151,6 +151,16 @@
       "manualCloses": 6,
       "dataTillIST": "21:36",
       "stale": false
+    },
+    "2026-12-03": {
+      "maxDD": 130.65,
+      "pct": 1.01,
+      "eqLow": 12747.72,
+      "closedPL": 64.39,
+      "baskets": 14,
+      "manualCloses": 4,
+      "dataTillIST": "12:59",
+      "stale": true
     }
   },
   "total": {
