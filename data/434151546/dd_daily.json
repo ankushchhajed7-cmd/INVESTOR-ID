@@ -161,6 +161,17 @@
       "manualCloses": 4,
       "dataTillIST": "12:59",
       "stale": true
+    },
+    "2026-12-04": {
+      "maxDD": null,
+      "pct": null,
+      "eqLow": null,
+      "closedPL": null,
+      "baskets": 0,
+      "manualCloses": 0,
+      "dataTillIST": null,
+      "stale": true,
+      "noData": true
     }
   },
   "total": {
