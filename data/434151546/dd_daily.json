@@ -252,6 +252,17 @@
    "dataTillIST": null,
    "stale": true,
    "noData": true
+  },
+  "2026-12-16": {
+   "maxDD": null,
+   "pct": null,
+   "eqLow": null,
+   "closedPL": null,
+   "baskets": 0,
+   "manualCloses": 0,
+   "dataTillIST": null,
+   "stale": true,
+   "noData": true
   }
  },
  "total": {
