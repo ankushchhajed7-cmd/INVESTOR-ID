@@ -1,0 +1,237 @@
+{
+ "at": 1797695262,
+ "deals_max": 308446465,
+ "orders_max": 316020912,
+ "magics": [
+  "0",
+  "222244",
+  "44446",
+  "44447",
+  "44449",
+  "44450",
+  "44452",
+  "44454",
+  "44455",
+  "44458",
+  "44459"
+ ],
+ "symbols": [
+  "BTCUSDm"
+ ],
+ "comments": [
+  "Rk Combo",
+  "Rk Combo2_Hunter",
+  "Rk Combo2_Lancer",
+  "Rk Combo2_Marksman",
+  "Rk Combo2_Phantom",
+  "Rk Combo2_Ranger",
+  "Rk Combo2_Scout",
+  "Rk Combo2_Sniper",
+  "Rk Combo2_Streagy 2",
+  "Rk Combo2_Streagy 3",
+  "Rk Combo2_Streagy 4",
+  "Rk Combo2_Streagy 5",
+  "Rk Combo2_Streagy 6",
+  "Rk Combo2_Striker",
+  "Rk Combo2_Vanguard",
+  "Rk Combo_Streagy 10",
+  "Rk Combo_Streagy 2",
+  "Rk Combo_Streagy 3",
+  "Rk Combo_Streagy 4",
+  "Rk Combo_Streagy 5",
+  "Rk Combo_Streagy 6",
+  "Rk Combo_Streagy 7",
+  "Rk Combo_Streagy 8",
+  "Rk Combo_Streagy 9",
+  "expired [2026.12.12 19:39]",
+  "expired [2026.12.13 00:39]",
+  "expired [2026.12.13 10:39]",
+  "expired [2026.12.13 10:45]",
+  "expired [2026.12.13 12:00]",
+  "expired [2026.12.13 17:00]",
+  "expired [2026.12.13 20:40]",
+  "expired [2026.12.14 01:45]",
+  "expired [2026.12.14 02:00]",
+  "expired [2026.12.14 08:05]",
+  "expired [2026.12.14 11:39]",
+  "expired [2026.12.14 15:05]",
+  "expired [2026.12.14 16:39]",
+  "expired [2026.12.14 16:45]",
+  "expired [2026.12.14 17:00]",
+  "expired [2026.12.14 19:00]",
+  "expired [2026.12.15 02:00]",
+  "expired [2026.12.15 06:15]",
+  "expired [2026.12.15 07:00]",
+  "expired [2026.12.15 21:15]",
+  "expired [2026.12.15 22:00]",
+  "expired [2026.12.16 03:00]",
+  "expired [2026.12.16 09:00]",
+  "expired [2026.12.17 03:45]",
+  "expired [2026.12.17 08:45]",
+  "expired [2026.12.17 15:05]",
+  "expired [2026.12.17 18:45]",
+  "expired [2026.12.18 04:45]",
+  "expired [2026.12.18 06:00]",
+  "expired [2026.12.18 06:15]",
+  "expired [2026.12.18 15:00]",
+  "expired [2026.12.18 15:05]",
+  "expired [2026.12.18 19:45]",
+  "expired [2026.12.18 20:00]",
+  "expired [2026.12.18 21:15]",
+  "expired [2026.12.19 00:45]",
+  "expired [2026.12.19 10:00]",
+  "expired [2026.12.19 11:00]"
+ ],
+ "lots": {
+  "222244": [
+   0.01,
+   0.02,
+   0.03
+  ],
+  "44455": [
+   0.01
+  ],
+  "44447": [
+   0.01,
+   0.02
+  ],
+  "44454": [
+   0.01
+  ],
+  "44459": [
+   0.01
+  ],
+  "44446": [
+   0.01
+  ],
+  "44458": [
+   0.01
+  ],
+  "44450": [
+   0.01
+  ]
+ },
+ "hours": {
+  "222244": [
+   4,
+   5,
+   6,
+   7,
+   10,
+   12,
+   14,
+   20,
+   22
+  ],
+  "44455": [
+   4,
+   6,
+   7,
+   9,
+   10,
+   12,
+   13,
+   14,
+   15,
+   16,
+   20,
+   22
+  ],
+  "44447": [
+   4,
+   6,
+   7,
+   9,
+   10,
+   12,
+   13,
+   14,
+   15,
+   16,
+   20,
+   22
+  ],
+  "44454": [
+   4,
+   6,
+   14
+  ],
+  "44459": [
+   4,
+   6,
+   14
+  ],
+  "44446": [
+   4
+  ],
+  "44458": [
+   4,
+   6,
+   14
+  ],
+  "44450": [
+   4,
+   6,
+   14
+  ]
+ },
+ "inputs": {
+  "222244": {
+   "inputs": {
+    "Timeframe": "M30",
+    "EntryRule": "M5: Close > EMA100 → SELL, warna BUY",
+    "StartLot": 0.02,
+    "BasketTargetUSD": 4.68,
+    "TPPoints": 1000000.0,
+    "SLPoints": 50000.0,
+    "PendingDistancePoints": 89860.0,
+    "PendingExpiryHours": 4.5,
+    "_time": "18:00–15:59"
+   },
+   "cm": "Rk Combo",
+   "trades": 16
+  },
+  "44455": {
+   "inputs": {
+    "Timeframe": "M5",
+    "EntryRule": "M5: 20-candle high/low breakout → BUY, warna SELL",
+    "StartLot": 0.01,
+    "BasketTargetUSD": 0.87,
+    "SLPoints": 20000.0,
+    "PendingDistancePoints": 158369.0,
+    "PendingExpiryHours": 15.0,
+    "_time": "23:00–20:59"
+   },
+   "cm": "Rk Combo#_Marksman",
+   "trades": 16
+  },
+  "44447": {
+   "inputs": {
+    "Timeframe": "M5",
+    "EntryRule": "M5: 20-candle high/low breakout → BUY, warna SELL",
+    "StartLot": 0.01,
+    "BasketTargetUSD": 0.57,
+    "SLPoints": 20000.0,
+    "PendingDistancePoints": 154923.0,
+    "PendingExpiryHours": 15.0,
+    "_time": "22:00–20:59"
+   },
+   "cm": "Rk Combo#_Lancer",
+   "trades": 15
+  },
+  "44454": {
+   "inputs": {
+    "Timeframe": "M5",
+    "EntryRule": "M5: 20-candle high/low breakout → BUY, warna SELL",
+    "StartLot": 0.01,
+    "SLPoints": 20000.0,
+    "PendingDistancePoints": 316054.0,
+    "PendingExpiryHours": 20.0,
+    "_time": "00:00–21:59"
+   },
+   "cm": "Rk Combo#_Phantom",
+   "trades": 3
+  }
+ },
+ "on": true
+}

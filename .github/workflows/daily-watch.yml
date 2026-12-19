@@ -1,0 +1,162 @@
+# Investor Watch v1.17 — ROZ KI APNE-AAP JAANCH (Daily Watch)
+# User (19 Dec 2026): "हाँ, अपने-आप बनाओ" + "डेली लाइव इसमें अपडेट देखो, कब ऑन हो रहा है, कब स्टॉप हो रहा है, क्या एंट्री रूल है"
+# watch.json ke har khate ke liye din me 4 baar (8 AM, 2 PM, 8 PM, 2 AM IST):
+#   - Reader EA (VPS) us khate ka taaza data bhej raha ho -> sirf "क्या नया" (MT5 install nahi)
+#   - warna Strategy Scan (GitHub Windows par MT5, investor login) -> phir "क्या नया"
+# Nateeja: data/<login>/daily.json  (SAMU FX PRIME ka 🕵 EA जाँच + Investor Watch dikhate hain)
+# Password: sirf repo secret  WATCH_PASS_<login>  (user khud daalta hai; kahin print / save nahi hota)
+# Khata jodna / hatana: Actions > Daily Watch > Run workflow (add + server, ya remove) — ya SAMU FX PRIME ka 📅 button.
+name: Daily Watch
+on:
+  schedule:
+    - cron: '30 2,8,14,20 * * *'
+  workflow_dispatch:
+    inputs:
+      add:
+        description: 'Khata jodo: account number (khaali = kuch nahi)'
+        required: false
+        default: ''
+      server:
+        description: 'Jode jaane wale khate ka server'
+        required: false
+        default: ''
+      platform:
+        description: 'MT5 ya MT4'
+        required: false
+        default: 'MT5'
+      installer:
+        description: 'Broker installer link (MT4 me zaroori)'
+        required: false
+        default: ''
+      remove:
+        description: 'Khata hatao: account number'
+        required: false
+        default: ''
+permissions:
+  contents: write
+concurrency:
+  group: daily-watch
+  cancel-in-progress: false
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      scan: ${{ steps.p.outputs.scan }}
+      ea: ${{ steps.p.outputs.ea }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - name: Khate ki list + kaun sa raasta
+        id: p
+        env:
+          W_ADD: ${{ inputs.add }}
+          W_SERVER: ${{ inputs.server }}
+          W_PLATFORM: ${{ inputs.platform }}
+          W_INSTALLER: ${{ inputs.installer }}
+          W_REMOVE: ${{ inputs.remove }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re, time
+          from datetime import datetime, timedelta, timezone
+          W = 'watch.json'
+          try: w = json.load(open(W, encoding='utf-8'))
+          except Exception: w = {'accounts': []}
+          acc = w.setdefault('accounts', [])
+          add, rem = os.environ.get('W_ADD', '').strip(), os.environ.get('W_REMOVE', '').strip()
+          changed = False
+          if add:
+              srv = os.environ.get('W_SERVER', '').strip()
+              pf = 'MT4' if os.environ.get('W_PLATFORM', '').strip().upper() == 'MT4' else 'MT5'
+              inst = os.environ.get('W_INSTALLER', '').strip()
+              if not add.isdigit() or not re.fullmatch(r'[A-Za-z0-9 ._\-]{2,60}', srv):
+                  raise SystemExit('add: account sirf number, server sahi naam chahiye')
+              if inst and not re.fullmatch(r'https://[^\s"\'<>]+', inst):
+                  raise SystemExit('installer https link hona chahiye')
+              acc[:] = [a for a in acc if a.get('login') != add]
+              acc.append({'login': add, 'server': srv, 'platform': pf, 'installer': inst, 'on': True,
+                          'added': datetime.now(timezone(timedelta(hours=5, minutes=30))).strftime('%Y-%m-%d')})
+              changed = True
+          if rem and rem.isdigit():
+              n = len(acc); acc[:] = [a for a in acc if a.get('login') != rem]; changed = changed or n != len(acc)
+          if changed:
+              json.dump(w, open(W, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+          scan, ea = [], []
+          for a in acc:
+              if not a.get('on', True) or not str(a.get('login', '')).isdigit():
+                  continue
+              lg = a['login']
+              live, st = {}, {}
+              try: live = json.load(open(f'data/{lg}/live.json', encoding='utf-8'))
+              except Exception: pass
+              try: st = json.load(open(f'data/{lg}/strategy.json', encoding='utf-8'))
+              except Exception: pass
+              fresh = False
+              if live and live.get('src') != 'scan':        # Reader EA (VPS) wala data
+                  try:
+                      off = float(st.get('server_offset_h') or a.get('offset_h') or 0)
+                      t = datetime.strptime(live.get('updatedAt', '')[:19], '%Y.%m.%d %H:%M:%S').replace(tzinfo=timezone.utc) - timedelta(hours=off)
+                      fresh = time.time() - t.timestamp() < 30 * 60
+                  except Exception: pass
+              (ea if fresh else scan).append({'login': lg, 'server': a.get('server', ''), 'platform': a.get('platform', 'MT5'), 'installer': a.get('installer', '')})
+          print('Scan (MT5 login):', [x['login'] for x in scan], ' Reader EA:', [x['login'] for x in ea])
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+              f.write('scan=' + json.dumps(scan) + '\n')
+              f.write('ea=' + json.dumps(ea) + '\n')
+          open('changed.flag', 'w').write('1' if changed else '0')
+          PY
+          if [ "$(cat changed.flag)" = "1" ]; then
+            rm -f changed.flag
+            git config user.name "daily-watch"; git config user.email "daily-watch@users.noreply.github.com"
+            git add watch.json && git commit -q -m "watch.json: khata list badli"
+            for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+          fi
+          rm -f changed.flag
+
+  scan:
+    needs: plan
+    if: needs.plan.outputs.scan != '[]' && needs.plan.outputs.scan != ''
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        include: ${{ fromJSON(needs.plan.outputs.scan) }}
+    uses: ./.github/workflows/strategy-scan.yml
+    with:
+      platform: ${{ matrix.platform }}
+      login: ${{ matrix.login }}
+      server: ${{ matrix.server }}
+      installer: ${{ matrix.installer }}
+      days: '0'
+      auto: '1'
+    secrets:
+      IW_KEY: ${{ secrets.IW_KEY }}
+      IW_PASS: ${{ secrets[format('WATCH_PASS_{0}', matrix.login)] }}
+
+  ea:
+    needs: plan
+    if: needs.plan.outputs.ea != '[]' && needs.plan.outputs.ea != ''
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        include: ${{ fromJSON(needs.plan.outputs.ea) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - name: Kya naya (Reader EA data se)
+        env:
+          IW_LOGIN: ${{ matrix.login }}
+        run: |
+          case "$IW_LOGIN" in ''|*[!0-9]*) echo "login galat"; exit 1;; esac
+          python3 scripts/daily_watch.py "data/$IW_LOGIN" --mode ea
+          git config user.name "daily-watch"; git config user.email "daily-watch@users.noreply.github.com"
+          git add "data/$IW_LOGIN/daily.json" "data/$IW_LOGIN/watch_state.json"
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -q -m "daily $IW_LOGIN $(date -u +%d%b-%H:%M)"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((i*5)); done
+          exit 1

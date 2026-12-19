@@ -1,4 +1,4 @@
-# Investor Watch v1.12 — STRATEGY SCAN (bina VPS) — MT5 + MT4 + Live Record (MT4 + MT5)
+# Investor Watch v1.17 — STRATEGY SCAN (bina VPS) — MT5 + MT4 + Live Record + roz ki apne-aap jaanch (workflow_call)
 # GitHub ki free Windows machine par MT5 install -> investor login -> poori history + candles
 # -> strategy analyser -> data/<login>/strategy.json + STRATEGY.md (+ history.json/live.json agar EA nahi likhta)
 # App ke "Scan" tab se chalta hai (ya Actions > Strategy Scan > Run workflow).
@@ -41,11 +41,27 @@ on:
         description: 'Record kis symbol par (khaali = sabse zyada trade wala)'
         required: false
         default: ''
+  # v1.17: roz ki apne-aap jaanch (daily-watch.yml) isi workflow ko bulati hai — password repo secret WATCH_PASS_<login> se
+  workflow_call:
+    inputs:
+      platform: {type: string, required: false, default: 'MT5'}
+      login: {type: string, required: true}
+      server: {type: string, required: true}
+      enc: {type: string, required: false, default: ''}
+      runner: {type: string, required: false, default: ''}
+      installer: {type: string, required: false, default: ''}
+      days: {type: string, required: false, default: '0'}
+      record: {type: string, required: false, default: '0'}
+      rec_symbol: {type: string, required: false, default: ''}
+      auto: {type: string, required: false, default: '1'}
+    secrets:
+      IW_KEY: {required: false}
+      IW_PASS: {required: false}
 permissions:
   contents: write
 concurrency:
   group: scan-${{ inputs.login }}
-  cancel-in-progress: true
+  cancel-in-progress: ${{ inputs.auto != '1' }}
 jobs:
   scan:
     runs-on: ${{ inputs.runner || 'windows-2022' }}
@@ -61,10 +77,25 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - name: Password hai?
+        id: pw
+        shell: bash
+        env:
+          IW_ENC: ${{ inputs.enc }}
+          IW_PASS: ${{ secrets.IW_PASS }}
+          IW_LOGIN: ${{ inputs.login }}
+        run: |
+          mkdir -p scan_tmp
+          if [ -n "$IW_ENC" ] || [ -n "$IW_PASS" ]; then echo "ok=1" >> "$GITHUB_OUTPUT"; exit 0; fi
+          echo "ok=0" >> "$GITHUB_OUTPUT"
+          echo "{\"stage\": \"nosecret\", \"ok\": false, \"msg\": \"Repo secret WATCH_PASS_$IW_LOGIN nahi mila (roz ki jaanch ka password)\"}" > scan_tmp/status.json
+          echo "::warning::Secret WATCH_PASS_$IW_LOGIN nahi mila — roz ki jaanch nahi hui"
       - name: Python packages
+        if: steps.pw.outputs.ok == '1'
         shell: bash
         run: python -m pip install -q MetaTrader5 cryptography
       - name: MT5 install
+        if: steps.pw.outputs.ok == '1'
         shell: pwsh
         env:
           IW_INSTALLER: ${{ inputs.installer }}
@@ -158,6 +189,7 @@ jobs:
           Write-Host "Terminal: $($term.FullName)"
           "IW_TERM=$($term.FullName)" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
       - name: MT4/MT5 se data (investor login)
+        if: steps.pw.outputs.ok == '1'
         shell: bash
         env:
           IW_PLATFORM: ${{ inputs.platform }}
@@ -168,10 +200,12 @@ jobs:
           IW_RECORD: ${{ inputs.record }}
           IW_RECSYM: ${{ inputs.rec_symbol }}
           IW_KEY: ${{ secrets.IW_KEY }}
+          IW_PASS: ${{ secrets.IW_PASS }}
         run: |
           if [ "$IW_PLATFORM" = "MT4" ]; then python scripts/mt4_run.py "$IW_TERM" scan_tmp
           else python scripts/mt5_fetch.py "$IW_TERM" scan_tmp; fi
       - name: Strategy nikalo
+        if: steps.pw.outputs.ok == '1'
         shell: bash
         env:
           IW_LOGIN: ${{ inputs.login }}
@@ -204,6 +238,7 @@ jobs:
           json.dump(out, open(f'data/{acc}/scan.json', 'w'), indent=1)
           print(out)
           PY
+          python scripts/daily_watch.py "data/$IW_LOGIN" --mode scan || echo "daily_watch nahi chala"
           git config user.name "strategy-scan"
           git config user.email "strategy-scan@users.noreply.github.com"
           git add "data/$IW_LOGIN"
