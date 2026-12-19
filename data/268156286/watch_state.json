@@ -1,7 +1,7 @@
 {
- "at": 1797695262,
- "deals_max": 308446465,
- "orders_max": 316020912,
+ "at": 1797696430,
+ "deals_max": 308565925,
+ "orders_max": 316073001,
  "magics": [
   "0",
   "222244",
@@ -135,6 +135,7 @@
    15,
    16,
    20,
+   21,
    22
   ],
   "44447": [
@@ -176,6 +177,20 @@
   ]
  },
  "inputs": {
+  "44455": {
+   "inputs": {
+    "Timeframe": "M5",
+    "EntryRule": "M5: 20-candle high/low breakout → BUY, warna SELL",
+    "StartLot": 0.01,
+    "BasketTargetUSD": 0.87,
+    "SLPoints": 20000.0,
+    "PendingDistancePoints": 153123.0,
+    "PendingExpiryHours": 15.0,
+    "_time": "23:00–20:59"
+   },
+   "cm": "Rk Combo#_Marksman",
+   "trades": 17
+  },
   "222244": {
    "inputs": {
     "Timeframe": "M30",
@@ -189,20 +204,6 @@
     "_time": "18:00–15:59"
    },
    "cm": "Rk Combo",
-   "trades": 16
-  },
-  "44455": {
-   "inputs": {
-    "Timeframe": "M5",
-    "EntryRule": "M5: 20-candle high/low breakout → BUY, warna SELL",
-    "StartLot": 0.01,
-    "BasketTargetUSD": 0.87,
-    "SLPoints": 20000.0,
-    "PendingDistancePoints": 158369.0,
-    "PendingExpiryHours": 15.0,
-    "_time": "23:00–20:59"
-   },
-   "cm": "Rk Combo#_Marksman",
    "trades": 16
   },
   "44447": {
