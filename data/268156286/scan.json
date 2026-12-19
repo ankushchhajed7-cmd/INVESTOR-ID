@@ -1,7 +1,7 @@
 {
- "state": "error",
- "stage": "password",
- "msg": "Password decrypt nahi hua \u2014 app me Secret key wahi daalo jo repo secret IW_KEY me hai",
- "at": 1797685689,
- "run": "https://github.com/ankushchhajed7-cmd/INVESTOR-ID/actions/runs/50490621805"
+ "state": "done",
+ "stage": "done",
+ "msg": "60 trades, 4 EA group",
+ "at": 1797686970,
+ "run": "https://github.com/ankushchhajed7-cmd/INVESTOR-ID/actions/runs/50492547310"
 }
