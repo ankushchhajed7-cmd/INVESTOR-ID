@@ -11,7 +11,7 @@
 import json, os, sys, time
 from datetime import datetime, timedelta, timezone
 
-VER = '1.17.0'
+VER = '1.17.1'
 IST = timezone(timedelta(hours=5, minutes=30))
 GAP_H = 3.0            # itne ghante koi halchal nahi = EA band (andaaza)
 DAYS_KEEP = 14
@@ -189,7 +189,7 @@ def status_now(ev, live, now, mode):
     return {'on': on, 'open': pos, 'pending': pend, 'last': when_hi(last) if last else '', 'txt': txt}
 
 
-def problem_of(sc, live, now, mode, off_h):
+def problem_of(sc, live, now, mode, off_h, acc=''):
     if mode == 'ea':
         t = parse_t((live or {}).get('updatedAt'), off_h)
         if not t or now - t > 30 * 60:
@@ -199,9 +199,9 @@ def problem_of(sc, live, now, mode, off_h):
         return None, ''
     stage, msg = sc.get('stage') or '', sc.get('msg') or ''
     if stage == 'nosecret':
-        return 'no_secret', 'रोज़ की जाँच के लिए password वाला GitHub secret नहीं मिला। INVESTOR-ID → Settings → Secrets → Actions में secret डालें (नाम ऊपर लिखा है)।'
+        return 'no_secret', f'रोज़ की जाँच के लिए password वाला GitHub secret नहीं मिला। INVESTOR-ID → Settings → Secrets and variables → Actions में secret WATCH_PASS_{acc} बनाकर उसमें investor password डालें।'
     if stage == 'login' or 'password' in msg.lower():
-        return 'login_fail', 'Login नहीं हुआ — investor password शायद बदल गया है। नया password उसी GitHub secret में डालें, अगली जाँच अपने-आप होगी।'
+        return 'login_fail', f'Login नहीं हुआ — investor password शायद बदल गया है। नया password GitHub secret WATCH_PASS_{acc} में Update करें, अगली जाँच अपने-आप होगी।'
     return 'scan_error', 'आज की जाँच पूरी नहीं हुई (' + (msg[:120] or stage or 'setup') + ')। अगली बार फिर कोशिश होगी।'
 
 
@@ -219,7 +219,7 @@ def run(acc_dir, mode='scan', now=None):
     ev = events(hist, live, off_h)
     rows = day_rows(ev, now)
     stat = status_now(ev, live, now, mode)
-    pkey, ptxt = problem_of(sc, live, now, mode, off_h)
+    pkey, ptxt = problem_of(sc, live, now, mode, off_h, acc)
     inputs = ea_inputs(st)
     if pkey and mode == 'scan':
         stat['txt'] += ' (पिछली सफल जाँच के हिसाब से)'
