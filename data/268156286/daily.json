@@ -2,16 +2,20 @@
  "ver": "1.17.0",
  "account": "***286",
  "mode": "scan",
- "checked_at": 1797695262,
- "checked": "19 दिसंबर, रात 9:17",
+ "checked_at": 1797695367,
+ "checked": "19 दिसंबर, रात 9:19",
  "has_new": false,
- "problem": null,
+ "problem": {
+  "key": "no_secret",
+  "txt": "रोज़ की जाँच के लिए password वाला GitHub secret नहीं मिला। INVESTOR-ID → Settings → Secrets → Actions में secret डालें (नाम ऊपर लिखा है)।",
+  "new": true
+ },
  "status": {
   "on": true,
   "open": 0,
   "pending": 22,
   "last": "19 दिसंबर, शाम 6:30",
-  "txt": "🟢 EA चालू लगता है — 22 pending order लगे"
+  "txt": "🟢 EA चालू लगता है — 22 pending order लगे (पिछली सफल जाँच के हिसाब से)"
  },
  "new": {
   "opens": 0,
@@ -21,8 +25,8 @@
  },
  "changes": [],
  "items": [
-  "🟢 EA चालू लगता है — 22 pending order लगे",
-  "📌 पहली रोज़ वाली जाँच — आज से जो नया होगा वो यहाँ दिखेगा।",
+  "⚠️ रोज़ की जाँच के लिए password वाला GitHub secret नहीं मिला। INVESTOR-ID → Settings → Secrets → Actions में secret डालें (नाम ऊपर लिखा है)।",
+  "🟢 EA चालू लगता है — 22 pending order लगे (पिछली सफल जाँच के हिसाब से)",
   "📅 19 दिसंबर: 10 trade खुले, 10 बंद (+$29.46), 35 order लगे · चालू (IST): 00:30–07:00, 10:30–18:30"
  ],
  "days": [
@@ -453,8 +457,20 @@
  ],
  "secret": "WATCH_PASS_268156286",
  "note": "चालू / बंद समय अंदाज़ा है: investor login से EA नहीं दिखता, सिर्फ़ उसके trades और orders की हलचल। 3 घंटे कोई हलचल नहीं = बंद माना।",
- "scan_run": "https://github.com/ankushchhajed7-cmd/INVESTOR-ID/actions/runs/50492547310",
+ "scan_run": "https://github.com/ankushchhajed7-cmd/INVESTOR-ID/actions/runs/50507088322",
  "log": [
+  {
+   "at": 1797695367,
+   "when": "19 दिसंबर, रात 9:19",
+   "new": {
+    "opens": 0,
+    "closes": 0,
+    "pl": 0.0,
+    "placed": 0
+   },
+   "changes": 0,
+   "problem": "no_secret"
+  },
   {
    "at": 1797695262,
    "when": "19 दिसंबर, रात 9:17",

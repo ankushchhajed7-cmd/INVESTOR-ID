@@ -1,7 +1,7 @@
 {
- "state": "done",
- "stage": "done",
- "msg": "60 trades, 4 EA group",
- "at": 1797686970,
- "run": "https://github.com/ankushchhajed7-cmd/INVESTOR-ID/actions/runs/50492547310"
+ "state": "error",
+ "stage": "nosecret",
+ "msg": "Repo secret WATCH_PASS_268156286 nahi mila (roz ki jaanch ka password)",
+ "at": 1797695367,
+ "run": "https://github.com/ankushchhajed7-cmd/INVESTOR-ID/actions/runs/50507088322"
 }
