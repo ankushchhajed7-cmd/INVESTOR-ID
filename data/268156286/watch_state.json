@@ -1,7 +1,7 @@
 {
- "at": 1797697637,
+ "at": 1797722726,
  "deals_max": 308565925,
- "orders_max": 316073001,
+ "orders_max": 316151185,
  "magics": [
   "0",
   "222244",
@@ -80,7 +80,11 @@
   "expired [2026.12.18 21:15]",
   "expired [2026.12.19 00:45]",
   "expired [2026.12.19 10:00]",
-  "expired [2026.12.19 11:00]"
+  "expired [2026.12.19 11:00]",
+  "expired [2026.12.19 16:30]",
+  "expired [2026.12.19 19:30]",
+  "expired [2026.12.19 21:30]",
+  "expired [2026.12.19 22:00]"
  ],
  "lots": {
   "222244": [
@@ -184,7 +188,7 @@
     "StartLot": 0.01,
     "BasketTargetUSD": 0.87,
     "SLPoints": 20000.0,
-    "PendingDistancePoints": 153123.0,
+    "PendingDistancePoints": 147877.0,
     "PendingExpiryHours": 15.0,
     "_time": "23:00–20:59"
    },
@@ -199,8 +203,8 @@
     "BasketTargetUSD": 4.68,
     "TPPoints": 1000000.0,
     "SLPoints": 50000.0,
-    "PendingDistancePoints": 89860.0,
-    "PendingExpiryHours": 4.5,
+    "PendingDistancePoints": 91443.0,
+    "PendingExpiryHours": 5.0,
     "_time": "18:00–15:59"
    },
    "cm": "Rk Combo",
@@ -213,7 +217,7 @@
     "StartLot": 0.01,
     "BasketTargetUSD": 0.57,
     "SLPoints": 20000.0,
-    "PendingDistancePoints": 154923.0,
+    "PendingDistancePoints": 149677.0,
     "PendingExpiryHours": 15.0,
     "_time": "22:00–20:59"
    },
@@ -226,7 +230,7 @@
     "EntryRule": "M5: 20-candle high/low breakout → BUY, warna SELL",
     "StartLot": 0.01,
     "SLPoints": 20000.0,
-    "PendingDistancePoints": 316054.0,
+    "PendingDistancePoints": 314706.0,
     "PendingExpiryHours": 20.0,
     "_time": "00:00–21:59"
    },
