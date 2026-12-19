@@ -6,7 +6,7 @@
 # Yahin decrypt hota hai, kahin print / save nahi hota.
 #
 # Usage: python scripts/mt5_fetch.py <terminal64.exe path> <out_dir>
-#   env: IW_LOGIN, IW_SERVER, IW_ENC, IW_KEY, IW_DAYS (0 = sab)
+#   env: IW_LOGIN, IW_SERVER, IW_ENC + IW_KEY (ya IW_PASS = roz ki jaanch ka secret), IW_DAYS (0 = sab)
 import base64, json, os, sys, time
 from datetime import datetime, timedelta, timezone
 
@@ -76,12 +76,16 @@ def main():
         fail('input', 'Login sirf number hona chahiye')
     if not server:
         fail('input', 'Server naam khaali hai')
-    if not key:
-        fail('input', 'Repo secret IW_KEY set nahi hai (Settings > Secrets > Actions)')
-    try:
-        pw = decrypt(enc, key)
-    except Exception:
-        fail('password', 'Password decrypt nahi hua — app me Secret key wahi daalo jo repo secret IW_KEY me hai')
+    pw = os.environ.get('IW_PASS', '')        # v1.17: roz ki jaanch — password repo secret WATCH_PASS_<login> se (kabhi print nahi)
+    if pw:
+        pw = pw.strip()
+    else:
+        if not key:
+            fail('input', 'Repo secret IW_KEY set nahi hai (Settings > Secrets > Actions)')
+        try:
+            pw = decrypt(enc, key)
+        except Exception:
+            fail('password', 'Password decrypt nahi hua — app me Secret key wahi daalo jo repo secret IW_KEY me hai')
     print('::add-mask::' + pw, flush=True)
 
     import MetaTrader5 as mt5

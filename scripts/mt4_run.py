@@ -102,12 +102,14 @@ def main():
         fail('input', 'Login sirf number hona chahiye')
     if not server:
         fail('input', 'Server naam khaali hai')
-    if not key:
-        fail('input', 'Repo secret IW_KEY set nahi hai (Settings > Secrets > Actions)')
-    try:
-        pw = decrypt(enc, key)
-    except Exception:
-        fail('password', 'Password decrypt nahi hua — app me Secret key wahi daalo jo repo secret IW_KEY me hai')
+    pw = (os.environ.get('IW_PASS', '') or '').strip()   # v1.17: roz ki jaanch — repo secret WATCH_PASS_<login>
+    if not pw:
+        if not key:
+            fail('input', 'Repo secret IW_KEY set nahi hai (Settings > Secrets > Actions)')
+        try:
+            pw = decrypt(enc, key)
+        except Exception:
+            fail('password', 'Password decrypt nahi hua — app me Secret key wahi daalo jo repo secret IW_KEY me hai')
     print('::add-mask::' + pw, flush=True)
 
     # 1) MT4 ki portable copy (Program Files se bahar, likhne ki dikkat na ho)

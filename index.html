@@ -641,8 +641,14 @@ function viewScan(){
   if(!f.login && cur) f.login = cur;
   if(!f.server && cache.live && cache.live.server) f.server = cache.live.server;
   const setupOpen = !scanCfg.pat || !scanCfg.key;
-  const st = cache.strat, sc = cache.scan;
+  const st = cache.strat, sc = cache.scan, dw = cache.daily;
   let rep = '';
+  if(dw && dw.items){   // v1.17: roz ki apne-aap jaanch (daily-watch.yml) — "क्या नया"
+    rep += `<div class="card"${dw.problem?' style="border-color:var(--sell)"':''}><b>📅 रोज़ की जाँच — क्या नया</b>
+      <div class="tiny" style="margin-top:2px">आख़िरी जाँच: ${esc(dw.checked)} IST · ${dw.mode==='ea'?'VPS Reader EA से':'Investor login scan से'}</div>
+      <div style="margin-top:6px;font-size:14px;line-height:1.5">${dw.items.map(x=>esc(x)).join('<br>')}</div>
+      <div class="tiny" style="margin-top:6px">${esc(dw.note||'')}</div></div>`;
+  }
   if(sc && sc.state==='error')
     rep += `<div class="card" style="border-color:var(--sell)"><b class="neg">Pichhla scan fail</b><div class="tiny" style="margin-top:4px">Step: ${esc(sc.stage)} · ${esc(sc.msg)}</div>${sc.run?`<a class="tiny" href="${esc(sc.run)}" target="_blank" style="color:var(--accent)">Run log</a>`:''}</div>`;
   if(st){
@@ -713,6 +719,7 @@ async function load(){
   try{ cache.hist=await getJson(cur,'history.json'); }catch(e){ cache.hist=null; }
   try{ cache.strat=await ghFile(cur,'strategy.json'); }catch(e){ cache.strat=null; }
   try{ cache.scan=await ghFile(cur,'scan.json'); }catch(e){ cache.scan=null; }
+  try{ cache.daily=await ghFile(cur,'daily.json'); }catch(e){ cache.daily=null; }
   if(!ok && cache.strat) ok=true;
   $('#dot').classList.toggle('ok',ok);
   $('#status').textContent = ok
@@ -750,7 +757,7 @@ renderAccts(); render(); load(); pollScan(); pollM1(); loadM1Status();
 if('serviceWorker' in navigator){ navigator.serviceWorker.register('sw.js').catch(()=>{}); }
 
 // ---- App update / hard refresh (v1.06) ----
-const APP_VER='1.16.0';
+const APP_VER='1.17.0';
 try{ const vt=document.getElementById('verTag'); if(vt) vt.textContent='v'+APP_VER; }catch(e){}   // header hamesha APP_VER se (pehle hardcoded v1.11 tha)
 async function hardReload(){
   const b=$('#updBtn'); if(b){ b.textContent='…'; b.disabled=true; }
