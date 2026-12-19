@@ -1,5 +1,5 @@
 # Strategy Scan (MT5) — ***286 (Exness-MT5Real39)
-Scan: 2026.12.19 16:07:09 UTC · history 2026.12.12 → 2026.12.19 · 61 trades · balance 164.42 USD
+Scan: 2026.12.19 16:14:16 UTC · history 2026.12.12 → 2026.12.19 · 61 trades · balance 164.42 USD
 
 > Ye sab trade history se nikala andaaza hai (EA ka asli code nahi). "pakka" = data se saaf dikh raha, "kamzor" = kam data.
 

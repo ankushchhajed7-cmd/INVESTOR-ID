@@ -2,9 +2,9 @@
  "ver": "1.17.1",
  "account": "***286",
  "mode": "scan",
- "checked_at": 1797696430,
- "checked": "19 दिसंबर, रात 9:37",
- "has_new": true,
+ "checked_at": 1797696857,
+ "checked": "19 दिसंबर, रात 9:44",
+ "has_new": false,
  "problem": null,
  "status": {
   "on": true,
@@ -14,18 +14,15 @@
   "txt": "🟢 EA चालू लगता है — 25 pending order लगे"
  },
  "new": {
-  "opens": 1,
-  "closes": 1,
-  "pl": -2.0,
-  "placed": 4
+  "opens": 0,
+  "closes": 0,
+  "pl": 0,
+  "placed": 0
  },
- "changes": [
-  "🕒 magic 44455 ने नए समय पर entry ली: 21:00 IST"
- ],
+ "changes": [],
  "items": [
   "🟢 EA चालू लगता है — 25 pending order लगे",
-  "📈 पिछली जाँच के बाद: 1 नए trade खुले, 1 बंद (−$2.00), 4 pending order लगे",
-  "🕒 magic 44455 ने नए समय पर entry ली: 21:00 IST",
+  "पिछली जाँच के बाद कोई नया trade या order नहीं।",
   "📅 19 दिसंबर: 11 trade खुले, 11 बंद (+$27.46), 39 order लगे · चालू (IST): 00:30–07:00, 10:30–21:30"
  ],
  "days": [
@@ -456,8 +453,20 @@
  ],
  "secret": "WATCH_PASS_268156286",
  "note": "चालू / बंद समय अंदाज़ा है: investor login से EA नहीं दिखता, सिर्फ़ उसके trades और orders की हलचल। 3 घंटे कोई हलचल नहीं = बंद माना।",
- "scan_run": "https://github.com/ankushchhajed7-cmd/INVESTOR-ID/actions/runs/50508164493",
+ "scan_run": "https://github.com/ankushchhajed7-cmd/INVESTOR-ID/actions/runs/50508316173",
  "log": [
+  {
+   "at": 1797696857,
+   "when": "19 दिसंबर, रात 9:44",
+   "new": {
+    "opens": 0,
+    "closes": 0,
+    "pl": 0,
+    "placed": 0
+   },
+   "changes": 0,
+   "problem": ""
+  },
   {
    "at": 1797696430,
    "when": "19 दिसंबर, रात 9:37",
