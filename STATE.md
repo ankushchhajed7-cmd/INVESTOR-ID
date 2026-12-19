@@ -8,7 +8,7 @@ The EA NEVER trades.
 
 ## Files
 - `index.html` — mobile PWA dashboard (GitHub Pages). Reads data via raw.githubusercontent.
-- `Investor Account Watcher v1.00.mq5` — Reader EA for MT5 (load in MetaEditor, run on VPS). Not required in the repo to work, kept here for safekeeping.
+- `Investor Account Watcher v1.11.mq5` — Reader EA for MT5 (VPS par). Purane v1.00–v1.05 19 Dec 2026 ko hataye (git history me hain).
 - `data/<account>/live.json` — current open positions + balance (auto-written by EA every ~20s)
 - `data/<account>/history.json` — closed deals, last N days (auto-written by EA, refreshed ~30 min)
 - `.github/workflows/m1-export.yml` + `scripts/m1_export.py` — **M1 Data (v1.13)** for SAMU Backtest Lab → `data/m1/`
@@ -27,6 +27,8 @@ Reader EA (VPS, investor login) → GitHub contents API (fine-grained PAT) → r
 GitHubOwner, GitHubRepo, GitHubBranch(main), GitHubToken(PAT), LiveSeconds(20), HistoryDays(60), HistoryRefreshMin(30), MaxDeals(1500).
 
 ## Version history
+- v1.16.0 (2026-12-19) — **SAFAI (user: "जो अकाउंट हम चेक कर रहे हैं वही रखना, बाकी सारा पुराना डाटा रिमूव", "सम गोल्ड किलर का डाटा रखे, बाकी सब हटा देना जो 12 खाते हैं पुराने").** Hataye: 11 purane khaton ka data (1112829, 26209579, 362293099, 36522042, 416515848, 429223031, 434151546, 434287899, 434476133, 464208541, 771355), Reader EA v1.00–v1.05 files, workflows mt5-diag + probe-url, app ka Trailing tab (Buster BTC trailing study, 28 Oct ko khatam). Rakhe: 268156286 (Exness Real39, 19 Dec Scan), 72929366 (InstaForex — SAMU GOLD KILLER), 414599532 + 160228093 (VPS Reader EA abhi live bhej raha), data/_vps, data/m1 + m1-export (SAMU Backtest Lab), data/paper + paper-sync + feed-check (SAMUSIGNAL AI), report/ (SAMU REPORT), compile-mq5, strategy-scan, pages, Reader EA v1.11. Sab purana git history me hai. App tabs: Live, Behaviour, History, Scan. SW iw-shell-v23.
+- 19 Dec 2026: SAMU FX PRIME v1.0.21+ ka 🕵 EA जाँच tab isi strategy-scan.yml ko chalata hai. Pehli asli MT5 Scan (Exness-MT5Real39 ***286) SAFAL — v1.15.0 start.ini login fix Exness par chalta hai. Seekh: token ko INVESTOR-ID par Actions Read and write chahiye; app ki secret key = repo secret IW_KEY (user ne 19 Dec ko IW_KEY nayi ki — Investor Watch app me bhi nayi key bharni hogi).
 - Watcher v1.11 (2026-11-25) — `Investor Account Watcher v1.11.mq5`: har ghante ke tick → `data/<acc>/ticks/<SYM>_<YYYYMMDD>_<HH>.csv` (ms,bid,ask; server time). Pehli baar pichhle 24 ghante. Vantage AurumX scalper (5 sec trade) samajhne ke liye. VPS par samusignal `vps-ea/` se Helper.
 - v1.15.0 (2026-11-25) — **Asli wajah mili:** `mt5-diag` workflow — Exness / Vantage / generic teeno installer, terminal build 5.0.0.6328, Python MetaTrader5 5.0.6231 aur 6180 — **bina login bhi** `initialize(path)` = -10005 IPC timeout. Yani naya MT5 build (MQL5 forum: build 6230+ ke baad) + pehli launch ka "account kholo" dialog Python IPC rokta hai; Vantage ki galti nahi, 19 Nov ke baad sab MT5 scan/M1 isi se fail. Fix (Scan): terminal ko pehle `/config:start.ini` (Login/Password/Server) se khud login karwao, 90 s ruko, ini mitao, phir Python initialize.
 - v1.14.9 (2026-11-25) — Vantage: build 5.0.0.6328 terminal 3 min chalta hai, phir bhi Python IPC timeout (bina login bhi). Runner image badla (20261103 → 20261111, windows-2025). Test: Scan ab default **windows-2022** par (input `runner` se badal sakte ho).
