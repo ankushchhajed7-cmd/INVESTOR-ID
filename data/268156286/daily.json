@@ -2,60 +2,81 @@
  "ver": "1.17.1",
  "account": "***286",
  "mode": "scan",
- "checked_at": 1797756242,
- "checked": "20 दिसंबर, दोपहर 2:14",
+ "checked_at": 1797792611,
+ "checked": "21 दिसंबर, दोपहर 12:20",
  "has_new": true,
  "problem": null,
  "status": {
   "on": true,
   "open": 0,
-  "pending": 21,
-  "last": "20 दिसंबर, दोपहर 1:30",
-  "txt": "🟢 EA चालू लगता है — 21 pending order लगे"
+  "pending": 24,
+  "last": "21 दिसंबर, दोपहर 12:00",
+  "txt": "🟢 EA चालू लगता है — 24 pending order लगे"
  },
  "new": {
   "opens": 3,
   "closes": 3,
-  "pl": 7.61,
-  "placed": 8
+  "pl": -3.07,
+  "placed": 12
  },
  "changes": [
-  "🆕 नया comment / strategy नाम: expired [2026.12.20 01:00]",
-  "🆕 नया comment / strategy नाम: expired [2026.12.20 02:00]",
-  "🆕 नया comment / strategy नाम: expired [2026.12.20 05:00]",
-  "🆕 नया comment / strategy नाम: expired [2026.12.20 06:00]",
-  "🆕 नया comment / strategy नाम: expired [2026.12.20 07:00]",
-  "🕒 magic 222244 ने नए समय पर entry ली: 8:00 IST",
-  "🕒 magic 44455 ने नए समय पर entry ली: 8:00 IST",
-  "🕒 magic 44447 ने नए समय पर entry ली: 8:00 IST"
+  "🆕 नया comment / strategy नाम: expired [2026.12.20 10:00]",
+  "🆕 नया comment / strategy नाम: expired [2026.12.20 15:00]",
+  "🆕 नया comment / strategy नाम: expired [2026.12.20 18:15]",
+  "🕒 magic 222244 ने नए समय पर entry ली: 19:00 IST",
+  "🕒 magic 44455 ने नए समय पर entry ली: 19:00 IST",
+  "🕒 magic 44447 ने नए समय पर entry ली: 19:00 IST"
  ],
  "items": [
-  "🟢 EA चालू लगता है — 21 pending order लगे",
-  "📈 पिछली जाँच के बाद: 3 नए trade खुले, 3 बंद (+$7.61), 8 pending order लगे",
-  "🆕 नया comment / strategy नाम: expired [2026.12.20 01:00]",
-  "🆕 नया comment / strategy नाम: expired [2026.12.20 02:00]",
-  "🆕 नया comment / strategy नाम: expired [2026.12.20 05:00]",
-  "🆕 नया comment / strategy नाम: expired [2026.12.20 06:00]",
-  "🆕 नया comment / strategy नाम: expired [2026.12.20 07:00]",
-  "🕒 magic 222244 ने नए समय पर entry ली: 8:00 IST",
-  "🕒 magic 44455 ने नए समय पर entry ली: 8:00 IST",
-  "🕒 magic 44447 ने नए समय पर entry ली: 8:00 IST",
-  "📅 20 दिसंबर: 3 trade खुले, 3 बंद (+$7.61), 11 order लगे · चालू (IST): 01:00–13:30"
+  "🟢 EA चालू लगता है — 24 pending order लगे",
+  "📈 पिछली जाँच के बाद: 3 नए trade खुले, 3 बंद (−$3.07), 12 pending order लगे",
+  "🆕 नया comment / strategy नाम: expired [2026.12.20 10:00]",
+  "🆕 नया comment / strategy नाम: expired [2026.12.20 15:00]",
+  "🆕 नया comment / strategy नाम: expired [2026.12.20 18:15]",
+  "🕒 magic 222244 ने नए समय पर entry ली: 19:00 IST",
+  "🕒 magic 44455 ने नए समय पर entry ली: 19:00 IST",
+  "🕒 magic 44447 ने नए समय पर entry ली: 19:00 IST",
+  "📅 21 दिसंबर: 0 trade खुले, 0 बंद (+$0.00), 2 order लगे · चालू (IST): 00:00–00:00"
  ],
  "days": [
   {
+   "date": "2026-12-21",
+   "opens": 0,
+   "closes": 0,
+   "pl": 0,
+   "placed": 2,
+   "cancelled": 0,
+   "first": "00:00",
+   "last": "00:00",
+   "on": [
+    [
+     "00:00",
+     "00:00"
+    ]
+   ],
+   "off": [],
+   "magics": [
+    44447,
+    44455
+   ],
+   "symbols": [
+    "BTCUSDm"
+   ],
+   "lots": []
+  },
+  {
    "date": "2026-12-20",
-   "opens": 3,
-   "closes": 3,
-   "pl": 7.61,
-   "placed": 11,
-   "cancelled": 11,
+   "opens": 6,
+   "closes": 6,
+   "pl": 4.54,
+   "placed": 21,
+   "cancelled": 17,
    "first": "01:00",
-   "last": "13:30",
+   "last": "23:45",
    "on": [
     [
      "01:00",
-     "13:30"
+     "23:45"
     ]
    ],
    "off": [],
@@ -505,8 +526,20 @@
  ],
  "secret": "WATCH_PASS_268156286",
  "note": "चालू / बंद समय अंदाज़ा है: investor login से EA नहीं दिखता, सिर्फ़ उसके trades और orders की हलचल। 3 घंटे कोई हलचल नहीं = बंद माना।",
- "scan_run": "https://github.com/ankushchhajed7-cmd/INVESTOR-ID/actions/runs/50602717170",
+ "scan_run": "https://github.com/ankushchhajed7-cmd/INVESTOR-ID/actions/runs/50664842639",
  "log": [
+  {
+   "at": 1797792611,
+   "when": "21 दिसंबर, दोपहर 12:20",
+   "new": {
+    "opens": 3,
+    "closes": 3,
+    "pl": -3.07,
+    "placed": 12
+   },
+   "changes": 6,
+   "problem": ""
+  },
   {
    "at": 1797756242,
    "when": "20 दिसंबर, दोपहर 2:14",
