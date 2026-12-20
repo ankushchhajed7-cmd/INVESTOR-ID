@@ -1,7 +1,7 @@
 {
- "at": 1797792611,
- "deals_max": 308835511,
- "orders_max": 316453075,
+ "at": 1797810793,
+ "deals_max": 308941156,
+ "orders_max": 316471376,
  "magics": [
   "0",
   "222244",
@@ -92,7 +92,9 @@
   "expired [2026.12.20 07:00]",
   "expired [2026.12.20 10:00]",
   "expired [2026.12.20 15:00]",
-  "expired [2026.12.20 18:15]"
+  "expired [2026.12.20 18:15]",
+  "expired [2026.12.20 20:00]",
+  "expired [2026.12.20 22:00]"
  ],
  "lots": {
   "222244": [
@@ -197,16 +199,16 @@
  "inputs": {
   "44455": {
    "inputs": {
-    "Timeframe": "M5",
+    "Timeframe": "M15",
     "EntryRule": "M5: 20-candle high/low breakout → BUY, warna SELL",
     "StartLot": 0.01,
     "BasketTargetUSD": 0.87,
     "SLPoints": 20000.0,
-    "PendingDistancePoints": 147877.0,
+    "PendingDistancePoints": 147707.0,
     "PendingExpiryHours": 15.0
    },
    "cm": "Rk Combo#_Marksman",
-   "trades": 19
+   "trades": 20
   },
   "222244": {
    "inputs": {
@@ -215,25 +217,25 @@
     "BasketTargetUSD": 4.68,
     "TPPoints": 1000000.0,
     "SLPoints": 50000.0,
-    "PendingDistancePoints": 85429.0,
-    "PendingExpiryHours": 5.2,
+    "PendingDistancePoints": 86711.0,
+    "PendingExpiryHours": 5.5,
     "_time": "18:00–15:59"
    },
    "cm": "Rk Combo",
-   "trades": 18
+   "trades": 19
   },
   "44447": {
    "inputs": {
-    "Timeframe": "M5",
+    "Timeframe": "M15",
     "EntryRule": "M5: 20-candle high/low breakout → BUY, warna SELL",
     "StartLot": 0.01,
     "BasketTargetUSD": 0.57,
     "SLPoints": 20000.0,
-    "PendingDistancePoints": 154923.0,
+    "PendingDistancePoints": 149457.0,
     "PendingExpiryHours": 15.0
    },
    "cm": "Rk Combo#_Lancer",
-   "trades": 17
+   "trades": 18
   },
   "44454": {
    "inputs": {
