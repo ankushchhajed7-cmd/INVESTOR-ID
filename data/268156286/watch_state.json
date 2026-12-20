@@ -1,7 +1,7 @@
 {
- "at": 1797722726,
- "deals_max": 308565925,
- "orders_max": 316151185,
+ "at": 1797756242,
+ "deals_max": 308676068,
+ "orders_max": 316264794,
  "magics": [
   "0",
   "222244",
@@ -84,7 +84,12 @@
   "expired [2026.12.19 16:30]",
   "expired [2026.12.19 19:30]",
   "expired [2026.12.19 21:30]",
-  "expired [2026.12.19 22:00]"
+  "expired [2026.12.19 22:00]",
+  "expired [2026.12.20 01:00]",
+  "expired [2026.12.20 02:00]",
+  "expired [2026.12.20 05:00]",
+  "expired [2026.12.20 06:00]",
+  "expired [2026.12.20 07:00]"
  ],
  "lots": {
   "222244": [
@@ -121,6 +126,7 @@
    5,
    6,
    7,
+   8,
    10,
    12,
    14,
@@ -131,6 +137,7 @@
    4,
    6,
    7,
+   8,
    9,
    10,
    12,
@@ -146,6 +153,7 @@
    4,
    6,
    7,
+   8,
    9,
    10,
    12,
@@ -189,11 +197,10 @@
     "BasketTargetUSD": 0.87,
     "SLPoints": 20000.0,
     "PendingDistancePoints": 147877.0,
-    "PendingExpiryHours": 15.0,
-    "_time": "23:00–20:59"
+    "PendingExpiryHours": 15.0
    },
    "cm": "Rk Combo#_Marksman",
-   "trades": 17
+   "trades": 18
   },
   "222244": {
    "inputs": {
@@ -203,12 +210,12 @@
     "BasketTargetUSD": 4.68,
     "TPPoints": 1000000.0,
     "SLPoints": 50000.0,
-    "PendingDistancePoints": 91443.0,
-    "PendingExpiryHours": 5.0,
+    "PendingDistancePoints": 89860.0,
+    "PendingExpiryHours": 5.2,
     "_time": "18:00–15:59"
    },
    "cm": "Rk Combo",
-   "trades": 16
+   "trades": 17
   },
   "44447": {
    "inputs": {
@@ -218,11 +225,10 @@
     "BasketTargetUSD": 0.57,
     "SLPoints": 20000.0,
     "PendingDistancePoints": 149677.0,
-    "PendingExpiryHours": 15.0,
-    "_time": "22:00–20:59"
+    "PendingExpiryHours": 15.0
    },
    "cm": "Rk Combo#_Lancer",
-   "trades": 15
+   "trades": 16
   },
   "44454": {
    "inputs": {
@@ -230,7 +236,7 @@
     "EntryRule": "M5: 20-candle high/low breakout → BUY, warna SELL",
     "StartLot": 0.01,
     "SLPoints": 20000.0,
-    "PendingDistancePoints": 314706.0,
+    "PendingDistancePoints": 316054.0,
     "PendingExpiryHours": 20.0,
     "_time": "00:00–21:59"
    },
