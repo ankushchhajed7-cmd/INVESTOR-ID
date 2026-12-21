@@ -2,60 +2,71 @@
  "ver": "1.17.1",
  "account": "***286",
  "mode": "scan",
- "checked_at": 1797810793,
- "checked": "21 दिसंबर, सुबह 5:23",
+ "checked_at": 1797845593,
+ "checked": "21 दिसंबर, दोपहर 3:03",
  "has_new": true,
  "problem": null,
  "status": {
   "on": true,
   "open": 0,
-  "pending": 24,
-  "last": "21 दिसंबर, सुबह 4:03",
-  "txt": "🟢 EA चालू लगता है — 24 pending order लगे"
+  "pending": 23,
+  "last": "21 दिसंबर, दोपहर 3:00",
+  "txt": "🟢 EA चालू लगता है — 23 pending order लगे"
  },
  "new": {
-  "opens": 3,
-  "closes": 3,
-  "pl": -2.27,
+  "opens": 1,
+  "closes": 1,
+  "pl": -3.0,
   "placed": 6
  },
  "changes": [
-  "🆕 नया comment / strategy नाम: expired [2026.12.20 20:00]",
-  "🆕 नया comment / strategy नाम: expired [2026.12.20 22:00]",
-  "✏️ magic 44455 — Timeframe: M5 → M15 (अंदाज़ा)",
-  "✏️ magic 44447 — Timeframe: M5 → M15 (अंदाज़ा)"
+  "🆕 नया comment / strategy नाम: expired [2026.12.21 05:00]",
+  "🆕 नया comment / strategy नाम: expired [2026.12.21 06:00]",
+  "🆕 नया comment / strategy नाम: expired [2026.12.21 08:30]",
+  "🆕 नया comment / strategy नाम: expired [2026.12.21 09:30]"
  ],
  "items": [
-  "🟢 EA चालू लगता है — 24 pending order लगे",
-  "📈 पिछली जाँच के बाद: 3 नए trade खुले, 3 बंद (−$2.27), 6 pending order लगे",
-  "🆕 नया comment / strategy नाम: expired [2026.12.20 20:00]",
-  "🆕 नया comment / strategy नाम: expired [2026.12.20 22:00]",
-  "✏️ magic 44455 — Timeframe: M5 → M15 (अंदाज़ा)",
-  "✏️ magic 44447 — Timeframe: M5 → M15 (अंदाज़ा)",
-  "📅 21 दिसंबर: 3 trade खुले, 3 बंद (−$2.27), 8 order लगे · चालू (IST): 00:00–04:03"
+  "🟢 EA चालू लगता है — 23 pending order लगे",
+  "📈 पिछली जाँच के बाद: 1 नए trade खुले, 1 बंद (−$3.00), 6 pending order लगे",
+  "🆕 नया comment / strategy नाम: expired [2026.12.21 05:00]",
+  "🆕 नया comment / strategy नाम: expired [2026.12.21 06:00]",
+  "🆕 नया comment / strategy नाम: expired [2026.12.21 08:30]",
+  "🆕 नया comment / strategy नाम: expired [2026.12.21 09:30]",
+  "📅 21 दिसंबर: 4 trade खुले, 4 बंद (−$5.27), 14 order लगे · चालू (IST): 00:00–04:03, 10:30–15:00"
  ],
  "days": [
   {
    "date": "2026-12-21",
-   "opens": 3,
-   "closes": 3,
-   "pl": -2.27,
-   "placed": 8,
-   "cancelled": 3,
+   "opens": 4,
+   "closes": 4,
+   "pl": -5.27,
+   "placed": 14,
+   "cancelled": 9,
    "first": "00:00",
-   "last": "04:03",
+   "last": "15:00",
    "on": [
     [
      "00:00",
      "04:03"
+    ],
+    [
+     "10:30",
+     "15:00"
     ]
    ],
-   "off": [],
+   "off": [
+    [
+     "04:03",
+     "10:30"
+    ]
+   ],
    "magics": [
     0,
     44446,
     44447,
+    44454,
     44455,
+    44459,
     222244
    ],
    "symbols": [
@@ -529,8 +540,20 @@
  ],
  "secret": "WATCH_PASS_268156286",
  "note": "चालू / बंद समय अंदाज़ा है: investor login से EA नहीं दिखता, सिर्फ़ उसके trades और orders की हलचल। 3 घंटे कोई हलचल नहीं = बंद माना।",
- "scan_run": "https://github.com/ankushchhajed7-cmd/INVESTOR-ID/actions/runs/50696566743",
+ "scan_run": "https://github.com/ankushchhajed7-cmd/INVESTOR-ID/actions/runs/50769678710",
  "log": [
+  {
+   "at": 1797845593,
+   "when": "21 दिसंबर, दोपहर 3:03",
+   "new": {
+    "opens": 1,
+    "closes": 1,
+    "pl": -3.0,
+    "placed": 6
+   },
+   "changes": 4,
+   "problem": ""
+  },
   {
    "at": 1797810793,
    "when": "21 दिसंबर, सुबह 5:23",
