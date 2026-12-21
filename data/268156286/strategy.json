@@ -2,7 +2,7 @@
  "src": "scan",
  "ver": "1.09.3",
  "platform": "MT5",
- "scanned": "2026.12.21 09:33:12",
+ "scanned": "2026.12.21 22:21:41",
  "account": {
   "login": "***286",
   "server": "Exness-MT5Real39",
@@ -18,7 +18,7 @@
  "total_trades": 71,
  "period": "2026.12.12 → 2026.12.21",
  "open_now": 0,
- "pending_now": 23,
+ "pending_now": 0,
  "deposits": 102.98,
  "withdrawals": 0,
  "eas": [
@@ -47,7 +47,7 @@
     ],
     [
      "Entry kab",
-     "M30 candle khulte hi (87.5% entries candle ke pehle 10 sec me)",
+     "M30 candle khulte hi (88.6% entries candle ke pehle 10 sec me)",
      "pakka"
     ],
     [
@@ -62,12 +62,12 @@
     ],
     [
      "Filter (andaaza)",
-     "BUY entries me 'Close > EMA50' 10.5% (normal 48.6%) [M5]",
+     "BUY entries me 'Pichhli candle green' 9.5% (normal 47.7%) [M15]",
      "achha andaaza"
     ],
     [
      "Filter (andaaza)",
-     "BUY entries me 'Pichhli candle green' 10.5% (normal 47.7%) [M15]",
+     "BUY entries me 'Close > EMA200' 9.5% (normal 47.2%) [M5]",
      "achha andaaza"
     ],
     [
@@ -92,7 +92,7 @@
     ],
     [
      "Pending order",
-     "Market se ≈ 85683.0 points door; na lage to ~5.5 ghante me cancel/expire (fill 18.8%)",
+     "Market se ≈ 88277.0 points door; na lage to ~6.5 ghante me cancel/expire (fill 17.1%)",
      "kamzor (kam data)"
     ],
     [
@@ -115,8 +115,8 @@
     "BasketTargetUSD": 4.68,
     "TPPoints": 1000000.0,
     "SLPoints": 50000.0,
-    "PendingDistancePoints": 85683.0,
-    "PendingExpiryHours": 5.5
+    "PendingDistancePoints": 88277.0,
+    "PendingExpiryHours": 6.5
    },
    "detail": {
     "trades": 20,
@@ -204,13 +204,14 @@
      "server_hours": {
       "0": 1,
       "1": 2,
-      "5": 1,
+      "5": 2,
       "6": 2,
       "7": 1,
+      "8": 1,
       "9": 5,
       "10": 1,
       "12": 1,
-      "13": 1,
+      "13": 2,
       "14": 2,
       "15": 3,
       "16": 1,
@@ -230,59 +231,59 @@
       "5": 1,
       "6": 1,
       "7": 1,
-      "10": 1,
+      "10": 2,
       "11": 1,
       "12": 1,
       "13": 1,
-      "14": 4,
+      "14": 5,
       "15": 2,
-      "18": 2,
+      "18": 3,
       "20": 3,
       "21": 3,
       "22": 2,
       "23": 2
      },
      "weekdays": {
-      "Som": 5,
+      "Som": 6,
       "Mangal": 5,
       "Budh": 7,
       "Guru": 1,
       "Shukra": 1,
-      "Shani": 2,
-      "Ravi": 11
+      "Shani": 3,
+      "Ravi": 12
      },
      "bar_open_pct": {
-      "M5": 87.5,
-      "M15": 87.5,
-      "M30": 87.5,
-      "H1": 43.8,
-      "H4": 6.2,
-      "D1": 3.1
+      "M5": 88.6,
+      "M15": 88.6,
+      "M30": 88.6,
+      "H1": 45.7,
+      "H4": 5.7,
+      "D1": 2.9
      },
      "entry_tf": "M30",
      "top_minutes": {
-      "00": 14,
-      "30": 14,
+      "00": 16,
+      "30": 15,
       "18": 4
      },
      "active_hours_server": "05:00–01:59",
      "min_gap_between_entries_min": 0.0
     },
     "pending": {
-     "count": 32,
+     "count": 35,
      "types": {
-      "BUY_STOP": 19,
-      "SELL_STOP": 13
+      "BUY_STOP": 21,
+      "SELL_STOP": 14
      },
      "states": {
-      "CANCELED": 25,
+      "CANCELED": 28,
       "FILLED": 6,
       "EXPIRED": 1
      },
-     "fill_pct": 18.8,
-     "dist_from_market_pts_median": 85683.0,
-     "dist_cv": 0.95,
-     "life_hours_median": 5.5,
+     "fill_pct": 17.1,
+     "dist_from_market_pts_median": 88277.0,
+     "dist_cv": 0.9,
+     "life_hours_median": 6.5,
      "tp_points_median": 1000000.0,
      "sl_points_median": 50000.0,
      "straddle_pct": 0.0
@@ -293,7 +294,7 @@
     "worst_trade_usd": -3.0,
     "closed_dd_usd": -8.11,
     "entry_rules": {
-     "samples": 32,
+     "samples": 35,
      "direction_rules": [
       {
        "tf": "M5",
@@ -301,7 +302,7 @@
        "mode": "ulta (reversal)",
        "rule": "Close > EMA100 → SELL, warna BUY",
        "match_pct": 100.0,
-       "n": 32
+       "n": 35
       },
       {
        "tf": "M5",
@@ -309,7 +310,7 @@
        "mode": "trend",
        "rule": "20-candle high/low breakout → BUY, warna SELL",
        "match_pct": 100.0,
-       "n": 25
+       "n": 28
       },
       {
        "tf": "M15",
@@ -317,81 +318,81 @@
        "mode": "trend",
        "rule": "20-candle high/low breakout → BUY, warna SELL",
        "match_pct": 100.0,
-       "n": 17
+       "n": 20
       },
       {
        "tf": "M15",
        "cond": "RSI14 > 50",
        "mode": "ulta (reversal)",
        "rule": "RSI14 > 50 → SELL, warna BUY",
-       "match_pct": 97.4,
-       "n": 32
-      },
-      {
-       "tf": "M5",
-       "cond": "Close > EMA20",
-       "mode": "ulta (reversal)",
-       "rule": "Close > EMA20 → SELL, warna BUY",
-       "match_pct": 90.9,
-       "n": 32
+       "match_pct": 97.6,
+       "n": 35
       },
       {
        "tf": "M15",
        "cond": "Close > EMA20",
        "mode": "ulta (reversal)",
        "rule": "Close > EMA20 → SELL, warna BUY",
-       "match_pct": 89.7,
-       "n": 32
+       "match_pct": 88.1,
+       "n": 35
+      },
+      {
+       "tf": "M5",
+       "cond": "Close > EMA20",
+       "mode": "ulta (reversal)",
+       "rule": "Close > EMA20 → SELL, warna BUY",
+       "match_pct": 85.7,
+       "n": 35
       }
      ],
      "filters": [
       {
-       "tf": "M5",
-       "side": "BUY",
-       "cond": "Close > EMA50",
-       "entries_pct": 10.5,
-       "normal_pct": 48.6,
-       "n": 19
-      },
-      {
        "tf": "M15",
        "side": "BUY",
        "cond": "Pichhli candle green",
-       "entries_pct": 10.5,
+       "entries_pct": 9.5,
        "normal_pct": 47.7,
-       "n": 19
+       "n": 21
       },
       {
        "tf": "M5",
        "side": "BUY",
        "cond": "Close > EMA200",
-       "entries_pct": 10.5,
-       "normal_pct": 47.4,
-       "n": 19
-      },
-      {
-       "tf": "M15",
-       "side": "BUY",
-       "cond": "Close > EMA50",
-       "entries_pct": 10.5,
-       "normal_pct": 46.7,
-       "n": 19
+       "entries_pct": 9.5,
+       "normal_pct": 47.2,
+       "n": 21
       },
       {
        "tf": "M5",
        "side": "SELL",
        "cond": "Close > EMA50",
-       "entries_pct": 84.6,
+       "entries_pct": 85.7,
        "normal_pct": 48.6,
-       "n": 13
+       "n": 14
+      },
+      {
+       "tf": "M15",
+       "side": "BUY",
+       "cond": "Close > EMA50",
+       "entries_pct": 9.5,
+       "normal_pct": 46.5,
+       "n": 21
+      },
+      {
+       "tf": "M5",
+       "side": "BUY",
+       "cond": "Close > EMA50",
+       "entries_pct": 14.3,
+       "normal_pct": 48.6,
+       "n": 21
       },
       {
        "tf": "M15",
        "side": "SELL",
        "cond": "Close > EMA50",
-       "entries_pct": 76.9,
-       "normal_pct": 46.7,
-       "n": 13
+       "entries_pct": 78.6,
+       "normal_pct": 46.5,
+       "n": 14
       }
      ],
      "rsi": {
@@ -402,7 +403,7 @@
         "max": 52.3
        },
        "SELL": {
-        "median": 62.5,
+        "median": 61.8,
         "min": 45.2,
         "max": 75.6
        }
@@ -421,14 +422,14 @@
       },
       "H1": {
        "BUY": {
-        "median": 46.0,
+        "median": 45.3,
         "min": 38.1,
         "max": 65.0
        },
        "SELL": {
-        "median": 48.6,
+        "median": 50.5,
         "min": 33.0,
-        "max": 66.9
+        "max": 67.6
        }
       }
      }
@@ -461,7 +462,7 @@
     ],
     [
      "Entry kab",
-     "M15 candle khulte hi (82.9% entries candle ke pehle 10 sec me)",
+     "M15 candle khulte hi (84.2% entries candle ke pehle 10 sec me)",
      "pakka"
     ],
     [
@@ -496,7 +497,7 @@
     ],
     [
      "Pending order",
-     "Market se ≈ 147877.0 points door; na lage to ~15.0 ghante me cancel/expire (fill 25.7%)",
+     "Market se ≈ 147746.0 points door; na lage to ~15.0 ghante me cancel/expire (fill 23.7%)",
      "kamzor (kam data)"
     ],
     [
@@ -518,7 +519,7 @@
     "StartLot": 0.01,
     "BasketTargetUSD": 0.87,
     "SLPoints": 20000.0,
-    "PendingDistancePoints": 147877.0,
+    "PendingDistancePoints": 147746.0,
     "PendingExpiryHours": 15.0
    },
    "detail": {
@@ -609,19 +610,19 @@
       "6": 3,
       "7": 2,
       "8": 1,
-      "9": 2,
-      "10": 2,
+      "9": 3,
+      "10": 3,
       "11": 1,
       "12": 2,
       "14": 1,
       "15": 4,
       "16": 1,
       "18": 2,
-      "19": 3,
+      "19": 4,
       "22": 1
      },
      "ist_hours": {
-      "0": 2,
+      "0": 3,
       "1": 2,
       "4": 1,
       "5": 3,
@@ -632,7 +633,7 @@
       "12": 2,
       "13": 1,
       "14": 2,
-      "15": 1,
+      "15": 3,
       "16": 2,
       "17": 1,
       "18": 1,
@@ -642,25 +643,25 @@
       "23": 1
      },
      "weekdays": {
-      "Som": 4,
+      "Som": 6,
       "Mangal": 3,
       "Budh": 4,
       "Guru": 3,
       "Shukra": 5,
       "Shani": 9,
-      "Ravi": 7
+      "Ravi": 8
      },
      "bar_open_pct": {
-      "M5": 91.4,
-      "M15": 82.9,
-      "M30": 51.4,
-      "H1": 45.7,
-      "H4": 8.6,
+      "M5": 92.1,
+      "M15": 84.2,
+      "M30": 55.3,
+      "H1": 47.4,
+      "H4": 7.9,
       "D1": 0.0
      },
      "entry_tf": "M15",
      "top_minutes": {
-      "00": 16,
+      "00": 18,
       "15": 7,
       "45": 5,
       "05": 3
@@ -669,22 +670,22 @@
      "min_gap_between_entries_min": 0.0
     },
     "pending": {
-     "count": 35,
+     "count": 38,
      "types": {
-      "BUY_STOP": 18,
-      "SELL_STOP": 17
+      "BUY_STOP": 20,
+      "SELL_STOP": 18
      },
      "states": {
-      "EXPIRED": 25,
+      "EXPIRED": 26,
       "FILLED": 9,
-      "CANCELED": 1
+      "CANCELED": 3
      },
-     "fill_pct": 25.7,
-     "dist_from_market_pts_median": 147877.0,
-     "dist_cv": 0.64,
+     "fill_pct": 23.7,
+     "dist_from_market_pts_median": 147746.0,
+     "dist_cv": 0.63,
      "life_hours_median": 15.0,
      "sl_points_median": 20000.0,
-     "straddle_pct": 11.4
+     "straddle_pct": 10.5
     },
     "hedge_overlap_pct": 0.0,
     "buy_sell_same_time": 0,
@@ -692,7 +693,7 @@
     "worst_trade_usd": -2.0,
     "closed_dd_usd": -2.22,
     "entry_rules": {
-     "samples": 35,
+     "samples": 38,
      "direction_rules": [
       {
        "tf": "M5",
@@ -700,7 +701,7 @@
        "mode": "trend",
        "rule": "20-candle high/low breakout → BUY, warna SELL",
        "match_pct": 100.0,
-       "n": 33
+       "n": 36
       },
       {
        "tf": "M15",
@@ -708,7 +709,7 @@
        "mode": "trend",
        "rule": "20-candle high/low breakout → BUY, warna SELL",
        "match_pct": 100.0,
-       "n": 32
+       "n": 35
       },
       {
        "tf": "H1",
@@ -716,31 +717,31 @@
        "mode": "trend",
        "rule": "20-candle high/low breakout → BUY, warna SELL",
        "match_pct": 100.0,
-       "n": 18
+       "n": 20
       },
       {
        "tf": "M5",
        "cond": "Close > EMA50",
        "mode": "ulta (reversal)",
        "rule": "Close > EMA50 → SELL, warna BUY",
-       "match_pct": 62.9,
-       "n": 35
+       "match_pct": 60.6,
+       "n": 38
       },
       {
        "tf": "M5",
        "cond": "EMA20 > EMA50",
        "mode": "ulta (reversal)",
        "rule": "EMA20 > EMA50 → SELL, warna BUY",
-       "match_pct": 62.9,
-       "n": 35
+       "match_pct": 60.6,
+       "n": 38
       },
       {
        "tf": "M15",
        "cond": "Close > EMA20",
        "mode": "ulta (reversal)",
        "rule": "Close > EMA20 → SELL, warna BUY",
-       "match_pct": 62.9,
-       "n": 35
+       "match_pct": 60.6,
+       "n": 38
       }
      ],
      "filters": [],
@@ -752,7 +753,7 @@
         "max": 78.8
        },
        "SELL": {
-        "median": 54.0,
+        "median": 52.9,
         "min": 23.2,
         "max": 66.1
        }
@@ -764,7 +765,7 @@
         "max": 75.3
        },
        "SELL": {
-        "median": 51.6,
+        "median": 50.9,
         "min": 19.9,
         "max": 68.0
        }
@@ -776,7 +777,7 @@
         "max": 69.0
        },
        "SELL": {
-        "median": 46.8,
+        "median": 46.6,
         "min": 34.8,
         "max": 67.6
        }
@@ -796,7 +797,7 @@
    "summary": [
     [
      "EA type",
-     "Pending order (SELL STOP, BUY STOP)",
+     "Pending order (BUY STOP, SELL STOP)",
      "achha andaaza"
     ],
     [
@@ -811,8 +812,8 @@
     ],
     [
      "Entry kab",
-     "M15 candle khulte hi (78.4% entries candle ke pehle 10 sec me)",
-     "achha andaaza"
+     "M15 candle khulte hi (80.0% entries candle ke pehle 10 sec me)",
+     "pakka"
     ],
     [
      "Trading time",
@@ -846,7 +847,7 @@
     ],
     [
      "Pending order",
-     "Market se ≈ 149677.0 points door; na lage to ~15.0 ghante me cancel/expire (fill 24.3%)",
+     "Market se ≈ 149546.0 points door; na lage to ~15.0 ghante me cancel/expire (fill 22.5%)",
      "kamzor (kam data)"
     ],
     [
@@ -868,7 +869,7 @@
     "StartLot": 0.01,
     "BasketTargetUSD": 0.57,
     "SLPoints": 20000.0,
-    "PendingDistancePoints": 149677.0,
+    "PendingDistancePoints": 149546.0,
     "PendingExpiryHours": 15.0
    },
    "detail": {
@@ -958,20 +959,20 @@
       "6": 3,
       "7": 3,
       "8": 1,
-      "9": 1,
-      "10": 2,
+      "9": 2,
+      "10": 3,
       "11": 1,
       "12": 2,
       "14": 1,
       "15": 4,
       "16": 1,
       "18": 2,
-      "19": 3,
+      "19": 4,
       "20": 1,
       "22": 2
      },
      "ist_hours": {
-      "0": 2,
+      "0": 3,
       "1": 3,
       "3": 1,
       "4": 1,
@@ -983,7 +984,7 @@
       "12": 1,
       "13": 3,
       "14": 1,
-      "15": 1,
+      "15": 3,
       "16": 2,
       "17": 1,
       "18": 1,
@@ -993,25 +994,25 @@
       "23": 1
      },
      "weekdays": {
-      "Som": 4,
+      "Som": 6,
       "Mangal": 3,
       "Budh": 4,
       "Guru": 4,
       "Shukra": 5,
       "Shani": 9,
-      "Ravi": 8
+      "Ravi": 9
      },
      "bar_open_pct": {
-      "M5": 86.5,
-      "M15": 78.4,
-      "M30": 45.9,
-      "H1": 40.5,
-      "H4": 8.1,
+      "M5": 87.5,
+      "M15": 80.0,
+      "M30": 50.0,
+      "H1": 42.5,
+      "H4": 7.5,
       "D1": 0.0
      },
      "entry_tf": "M15",
      "top_minutes": {
-      "00": 15,
+      "00": 17,
       "15": 7,
       "45": 6,
       "05": 3
@@ -1020,22 +1021,22 @@
      "min_gap_between_entries_min": 0.0
     },
     "pending": {
-     "count": 37,
+     "count": 40,
      "types": {
-      "SELL_STOP": 19,
-      "BUY_STOP": 18
+      "BUY_STOP": 20,
+      "SELL_STOP": 20
      },
      "states": {
-      "EXPIRED": 25,
+      "EXPIRED": 26,
       "FILLED": 9,
-      "CANCELED": 3
+      "CANCELED": 5
      },
-     "fill_pct": 24.3,
-     "dist_from_market_pts_median": 149677.0,
+     "fill_pct": 22.5,
+     "dist_from_market_pts_median": 149546.0,
      "dist_cv": 0.62,
      "life_hours_median": 15.0,
      "sl_points_median": 20000.0,
-     "straddle_pct": 16.2
+     "straddle_pct": 15.0
     },
     "hedge_overlap_pct": 0.0,
     "buy_sell_same_time": 0,
@@ -1043,7 +1044,7 @@
     "worst_trade_usd": -2.0,
     "closed_dd_usd": -3.06,
     "entry_rules": {
-     "samples": 37,
+     "samples": 40,
      "direction_rules": [
       {
        "tf": "M5",
@@ -1051,7 +1052,7 @@
        "mode": "trend",
        "rule": "20-candle high/low breakout → BUY, warna SELL",
        "match_pct": 100.0,
-       "n": 35
+       "n": 38
       },
       {
        "tf": "M15",
@@ -1059,7 +1060,7 @@
        "mode": "trend",
        "rule": "20-candle high/low breakout → BUY, warna SELL",
        "match_pct": 100.0,
-       "n": 35
+       "n": 38
       },
       {
        "tf": "H1",
@@ -1067,31 +1068,31 @@
        "mode": "trend",
        "rule": "20-candle high/low breakout → BUY, warna SELL",
        "match_pct": 100.0,
-       "n": 21
+       "n": 23
       },
       {
        "tf": "M5",
        "cond": "EMA20 > EMA50",
        "mode": "ulta (reversal)",
        "rule": "EMA20 > EMA50 → SELL, warna BUY",
-       "match_pct": 62.1,
-       "n": 37
-      },
-      {
-       "tf": "M15",
-       "cond": "EMA9 > EMA20",
-       "mode": "ulta (reversal)",
-       "rule": "EMA9 > EMA20 → SELL, warna BUY",
-       "match_pct": 59.5,
-       "n": 37
+       "match_pct": 60.0,
+       "n": 40
       },
       {
        "tf": "M5",
        "cond": "Pichhli 2 candle green",
        "mode": "trend",
        "rule": "Pichhli 2 candle green → BUY, warna SELL",
-       "match_pct": 58.6,
-       "n": 37
+       "match_pct": 57.5,
+       "n": 40
+      },
+      {
+       "tf": "M15",
+       "cond": "Pichhli candle green",
+       "mode": "trend",
+       "rule": "Pichhli candle green → BUY, warna SELL",
+       "match_pct": 57.5,
+       "n": 40
       }
      ],
      "filters": [],
@@ -1103,7 +1104,7 @@
         "max": 78.8
        },
        "SELL": {
-        "median": 51.7,
+        "median": 50.9,
         "min": 23.2,
         "max": 67.3
        }
@@ -1115,7 +1116,7 @@
         "max": 75.3
        },
        "SELL": {
-        "median": 51.6,
+        "median": 50.9,
         "min": 19.9,
         "max": 68.0
        }
@@ -1127,7 +1128,7 @@
         "max": 69.0
        },
        "SELL": {
-        "median": 49.2,
+        "median": 49.1,
         "min": 34.8,
         "max": 69.0
        }
@@ -1162,8 +1163,8 @@
     ],
     [
      "Entry kab",
-     "M5 candle khulte hi (81.8% entries candle ke pehle 10 sec me)",
-     "pakka"
+     "M15 candle khulte hi (75.0% entries candle ke pehle 10 sec me)",
+     "achha andaaza"
     ],
     [
      "Trading time (IST)",
@@ -1174,6 +1175,16 @@
      "Direction rule (andaaza)",
      "20-candle high/low breakout → BUY, warna SELL [M5] — 100.0% entries se match",
      "pakka"
+    ],
+    [
+     "Filter (andaaza)",
+     "SELL entries me 'Close > EMA50' 70.0% (normal 48.4%) [M5]",
+     "achha andaaza"
+    ],
+    [
+     "Filter (andaaza)",
+     "BUY entries me 'Pichhli candle green' 71.4% (normal 50.0%) [H1]",
+     "achha andaaza"
     ],
     [
      "Lot",
@@ -1192,7 +1203,7 @@
     ],
     [
      "Pending order",
-     "Market se ≈ 314706.0 points door; M5 pichhli candle high/low se 310714.0 points aage; na lage to ~20.0 ghante me cancel/expire (fill 9.1%)",
+     "Market se ≈ 288877.0 points door; M5 pichhli candle high/low se 285338.0 points aage; na lage to ~20.0 ghante me cancel/expire (fill 8.3%)",
      "kamzor (kam data)"
     ],
     [
@@ -1209,11 +1220,11 @@
    "inputs": {
     "Symbol": "BTCUSDm",
     "Magic": 44454,
-    "Timeframe": "M5",
+    "Timeframe": "M15",
     "EntryRule": "M5: 20-candle high/low breakout → BUY, warna SELL",
     "StartLot": 0.01,
     "SLPoints": 20000.0,
-    "PendingDistancePoints": 314706.0,
+    "PendingDistancePoints": 288877.0,
     "PendingExpiryHours": 20.0
    },
    "detail": {
@@ -1267,7 +1278,8 @@
       "1": 1,
       "2": 1,
       "4": 2,
-      "6": 1,
+      "5": 1,
+      "6": 2,
       "7": 3,
       "8": 1,
       "9": 1,
@@ -1287,8 +1299,8 @@
       "3": 1,
       "6": 1,
       "7": 2,
-      "10": 2,
-      "11": 1,
+      "10": 3,
+      "11": 2,
       "12": 1,
       "13": 2,
       "14": 2,
@@ -1301,7 +1313,7 @@
       "21": 1
      },
      "weekdays": {
-      "Som": 1,
+      "Som": 3,
       "Mangal": 2,
       "Budh": 2,
       "Guru": 2,
@@ -1310,16 +1322,16 @@
       "Ravi": 5
      },
      "bar_open_pct": {
-      "M5": 81.8,
-      "M15": 72.7,
-      "M30": 59.1,
-      "H1": 54.5,
-      "H4": 4.5,
+      "M5": 83.3,
+      "M15": 75.0,
+      "M30": 62.5,
+      "H1": 58.3,
+      "H4": 4.2,
       "D1": 0.0
      },
-     "entry_tf": "M5",
+     "entry_tf": "M15",
      "top_minutes": {
-      "00": 12,
+      "00": 14,
       "45": 4,
       "38": 2,
       "39": 1
@@ -1328,25 +1340,25 @@
      "min_gap_between_entries_min": 60.0
     },
     "pending": {
-     "count": 22,
+     "count": 24,
      "types": {
-      "BUY_STOP": 13,
-      "SELL_STOP": 9
+      "BUY_STOP": 14,
+      "SELL_STOP": 10
      },
      "states": {
       "EXPIRED": 17,
-      "CANCELED": 3,
+      "CANCELED": 5,
       "FILLED": 2
      },
-     "fill_pct": 9.1,
-     "dist_from_market_pts_median": 314706.0,
-     "dist_cv": 0.44,
+     "fill_pct": 8.3,
+     "dist_from_market_pts_median": 288877.0,
+     "dist_cv": 0.45,
      "life_hours_median": 20.0,
      "sl_points_median": 20000.0,
-     "straddle_pct": 9.1,
+     "straddle_pct": 8.3,
      "vs_prev_candle": {
       "tf": "M5",
-      "beyond_high_low_pts_median": 310714.0,
+      "beyond_high_low_pts_median": 285338.0,
       "cv": 0.45
      }
     },
@@ -1356,7 +1368,7 @@
     "worst_trade_usd": -2.0,
     "closed_dd_usd": -2.0,
     "entry_rules": {
-     "samples": 22,
+     "samples": 24,
      "direction_rules": [
       {
        "tf": "M5",
@@ -1364,7 +1376,7 @@
        "mode": "trend",
        "rule": "20-candle high/low breakout → BUY, warna SELL",
        "match_pct": 100.0,
-       "n": 22
+       "n": 24
       },
       {
        "tf": "M15",
@@ -1372,7 +1384,7 @@
        "mode": "trend",
        "rule": "20-candle high/low breakout → BUY, warna SELL",
        "match_pct": 100.0,
-       "n": 22
+       "n": 24
       },
       {
        "tf": "H1",
@@ -1380,67 +1392,84 @@
        "mode": "trend",
        "rule": "20-candle high/low breakout → BUY, warna SELL",
        "match_pct": 100.0,
-       "n": 22
-      },
-      {
-       "tf": "H1",
-       "cond": "Close > EMA100",
-       "mode": "ulta (reversal)",
-       "rule": "Close > EMA100 → SELL, warna BUY",
-       "match_pct": 64.1,
-       "n": 22
-      },
-      {
-       "tf": "M15",
-       "cond": "EMA50 > EMA200",
-       "mode": "ulta (reversal)",
-       "rule": "EMA50 > EMA200 → SELL, warna BUY",
-       "match_pct": 62.0,
-       "n": 22
+       "n": 24
       },
       {
        "tf": "M15",
        "cond": "Pichhli 2 candle green",
        "mode": "trend",
        "rule": "Pichhli 2 candle green → BUY, warna SELL",
-       "match_pct": 62.0,
-       "n": 22
+       "match_pct": 65.0,
+       "n": 24
+      },
+      {
+       "tf": "H1",
+       "cond": "Close > EMA100",
+       "mode": "ulta (reversal)",
+       "rule": "Close > EMA100 → SELL, warna BUY",
+       "match_pct": 62.1,
+       "n": 24
+      },
+      {
+       "tf": "M15",
+       "cond": "EMA50 > EMA200",
+       "mode": "ulta (reversal)",
+       "rule": "EMA50 > EMA200 → SELL, warna BUY",
+       "match_pct": 60.0,
+       "n": 24
       }
      ],
-     "filters": [],
+     "filters": [
+      {
+       "tf": "M5",
+       "side": "SELL",
+       "cond": "Close > EMA50",
+       "entries_pct": 70.0,
+       "normal_pct": 48.4,
+       "n": 10
+      },
+      {
+       "tf": "H1",
+       "side": "BUY",
+       "cond": "Pichhli candle green",
+       "entries_pct": 71.4,
+       "normal_pct": 50.0,
+       "n": 14
+      }
+     ],
      "rsi": {
       "M5": {
        "BUY": {
-        "median": 56.7,
+        "median": 55.4,
         "min": 40.4,
         "max": 78.8
        },
        "SELL": {
-        "median": 55.9,
+        "median": 57.2,
         "min": 31.3,
         "max": 67.3
        }
       },
       "M15": {
        "BUY": {
-        "median": 50.9,
+        "median": 50.3,
         "min": 33.7,
         "max": 75.3
        },
        "SELL": {
-        "median": 58.8,
+        "median": 57.9,
         "min": 34.0,
         "max": 67.5
        }
       },
       "H1": {
        "BUY": {
-        "median": 49.9,
+        "median": 48.4,
         "min": 30.9,
         "max": 69.0
        },
        "SELL": {
-        "median": 65.2,
+        "median": 56.9,
         "min": 38.9,
         "max": 69.0
        }
