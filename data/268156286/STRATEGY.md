@@ -1,5 +1,5 @@
 # Strategy Scan (MT5) — ***286 (Exness-MT5Real39)
-Scan: 2026.12.22 09:30:48 UTC · history 2026.12.12 → 2026.12.21 · 71 trades · balance 163.69 USD
+Scan: 2026.12.22 20:36:23 UTC · history 2026.12.12 → 2026.12.21 · 71 trades · balance 163.69 USD
 
 > Ye sab trade history se nikala andaaza hai (EA ka asli code nahi). "pakka" = data se saaf dikh raha, "kamzor" = kam data.
 
@@ -41,7 +41,7 @@ PendingExpiryHours = 6.5
 - [M15] 20-candle high/low breakout → BUY, warna SELL — 100.0% (20 entries, trend)
 - [M15] RSI14 > 50 → SELL, warna BUY — 97.6% (35 entries, ulta (reversal))
 - [M15] Close > EMA20 → SELL, warna BUY — 88.1% (35 entries, ulta (reversal))
-- [M5] Close > EMA50 → SELL, warna BUY — 85.7% (35 entries, ulta (reversal))
+- [M5] Close > EMA20 → SELL, warna BUY — 85.7% (35 entries, ulta (reversal))
 **Filters (entries vs normal market):**
 - [M15] BUY: Pichhli candle green — entries me 9.5%, normal 47.7%
 - [M5] BUY: Close > EMA200 — entries me 9.5%, normal 47.2%
@@ -128,7 +128,7 @@ PendingExpiryHours = 15.0
 - [H1] 20-candle high/low breakout → BUY, warna SELL — 100.0% (23 entries, trend)
 - [M5] EMA20 > EMA50 → SELL, warna BUY — 60.0% (40 entries, ulta (reversal))
 - [M5] Pichhli 2 candle green → BUY, warna SELL — 57.5% (40 entries, trend)
-- [M15] EMA9 > EMA20 → SELL, warna BUY — 57.5% (40 entries, ulta (reversal))
+- [M15] Pichhli candle green → BUY, warna SELL — 57.5% (40 entries, trend)
 **RSI14 entry par:** M5 BUY med 50.6 (18.4–78.8), SELL med 50.9 (23.2–67.3); M15 BUY med 47.3 (23.0–75.3), SELL med 50.9 (19.9–68.0); H1 BUY med 47.0 (21.6–69.0), SELL med 49.1 (34.8–69.0)
 **Entries ghante ke hisaab se (IST):** 0:00=3, 1:00=3, 3:00=1, 4:00=1, 5:00=3, 7:00=2, 8:00=2, 10:00=3, 11:00=3, 12:00=1, 13:00=3, 14:00=1, 15:00=3, 16:00=2, 17:00=1, 18:00=1, 19:00=1, 20:00=4, 22:00=1, 23:00=1
 **Din:** Som=6, Mangal=3, Budh=4, Guru=4, Shukra=5, Shani=9, Ravi=9
