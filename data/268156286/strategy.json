@@ -2,7 +2,7 @@
  "src": "scan",
  "ver": "1.09.3",
  "platform": "MT5",
- "scanned": "2026.12.21 22:21:41",
+ "scanned": "2026.12.22 09:30:48",
  "account": {
   "login": "***286",
   "server": "Exness-MT5Real39",
@@ -338,9 +338,9 @@
       },
       {
        "tf": "M5",
-       "cond": "Close > EMA20",
+       "cond": "Close > EMA50",
        "mode": "ulta (reversal)",
-       "rule": "Close > EMA20 → SELL, warna BUY",
+       "rule": "Close > EMA50 → SELL, warna BUY",
        "match_pct": 85.7,
        "n": 35
       }
@@ -1088,9 +1088,9 @@
       },
       {
        "tf": "M15",
-       "cond": "Pichhli candle green",
-       "mode": "trend",
-       "rule": "Pichhli candle green → BUY, warna SELL",
+       "cond": "EMA9 > EMA20",
+       "mode": "ulta (reversal)",
+       "rule": "EMA9 > EMA20 → SELL, warna BUY",
        "match_pct": 57.5,
        "n": 40
       }
