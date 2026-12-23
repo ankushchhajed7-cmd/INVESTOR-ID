@@ -6,10 +6,13 @@
 # Nateeja: data/<login>/daily.json  (SAMU FX PRIME ka 🕵 EA जाँच + Investor Watch dikhate hain)
 # Password: sirf repo secret  WATCH_PASS_<login>  (user khud daalta hai; kahin print / save nahi hota)
 # Khata jodna / hatana: Actions > Daily Watch > Run workflow (add + server, ya remove) — ya SAMU FX PRIME ka 📅 button.
+# v1.18 (23 Dec 2026, user: "आप इसको कंटिन्यू ऑनलाइन वॉच करेंगे तो थोड़ा सा ज़्यादा डिटेल में ध्यान में आएगा"):
+#   cron ab har 2 ghante. Har khate ki apni ghadi watch.json "hours_utc" me (na ho to purane 2,8,14,20 UTC = 8 AM, 2 PM, 8 PM, 2 AM IST).
+#   "cycles": true wale khate ke liye har scan ke baad scripts/cycle_log.py (hedge chakra log: cycles.json + CYCLES.md).
 name: Daily Watch
 on:
   schedule:
-    - cron: '30 2,8,14,20 * * *'
+    - cron: '30 */2 * * *'
   workflow_dispatch:
     inputs:
       add:
@@ -83,9 +86,18 @@ jobs:
           if changed:
               json.dump(w, open(W, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
           scan, ea = [], []
+          # schedule: har khata sirf apne ghante (hours_utc) par; GitHub ki der (1.5 ghante tak) ko pichhle slot me gino
+          slot = None
+          if os.environ.get('GITHUB_EVENT_NAME') == 'schedule':
+              t = datetime.now(timezone.utc) - timedelta(minutes=30)
+              slot = t.hour - (t.hour % 2)
           for a in acc:
               if not a.get('on', True) or not str(a.get('login', '')).isdigit():
                   continue
+              if slot is not None:
+                  hrs = a.get('hours_utc') or [2, 8, 14, 20]
+                  if slot not in [int(h) for h in hrs]:
+                      continue
               lg = a['login']
               live, st = {}, {}
               try: live = json.load(open(f'data/{lg}/live.json', encoding='utf-8'))

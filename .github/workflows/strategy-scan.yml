@@ -239,6 +239,7 @@ jobs:
           print(out)
           PY
           python scripts/daily_watch.py "data/$IW_LOGIN" --mode scan || echo "daily_watch nahi chala"
+          python scripts/cycle_log.py "data/$IW_LOGIN" || echo "cycle_log nahi chala"
           git config user.name "strategy-scan"
           git config user.email "strategy-scan@users.noreply.github.com"
           git add "data/$IW_LOGIN"
