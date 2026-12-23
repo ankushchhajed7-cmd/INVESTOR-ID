@@ -7,6 +7,30 @@
    "installer": "",
    "on": true,
    "added": "2026-12-19"
+  },
+  {
+   "login": "416673140",
+   "server": "Exness-MT5Trial14",
+   "platform": "MT5",
+   "installer": "",
+   "on": true,
+   "added": "2026-12-23",
+   "hours_utc": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22
+   ],
+   "cycles": true,
+   "note": "NEXORA v1.6 copy account, har 2 ghante + hedge chakra log"
   }
  ]
 }
