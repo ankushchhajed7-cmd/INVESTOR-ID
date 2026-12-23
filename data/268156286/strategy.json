@@ -2,7 +2,7 @@
  "src": "scan",
  "ver": "1.09.3",
  "platform": "MT5",
- "scanned": "2026.12.23 00:49:37",
+ "scanned": "2026.12.23 09:08:48",
  "account": {
   "login": "***286",
   "server": "Exness-MT5Real39",
@@ -1088,9 +1088,9 @@
       },
       {
        "tf": "M15",
-       "cond": "Pichhli candle green",
-       "mode": "trend",
-       "rule": "Pichhli candle green → BUY, warna SELL",
+       "cond": "EMA9 > EMA20",
+       "mode": "ulta (reversal)",
+       "rule": "EMA9 > EMA20 → SELL, warna BUY",
        "match_pct": 57.5,
        "n": 40
       }
