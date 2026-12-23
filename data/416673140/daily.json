@@ -2,13 +2,13 @@
  "ver": "1.17.1",
  "account": "***140",
  "mode": "scan",
- "checked_at": 1798046938,
- "checked": "23 दिसंबर, रात 10:58",
+ "checked_at": 1798068111,
+ "checked": "24 दिसंबर, सुबह 4:51",
  "has_new": false,
  "problem": {
   "key": "no_secret",
   "txt": "रोज़ की जाँच के लिए password वाला GitHub secret नहीं मिला। INVESTOR-ID → Settings → Secrets and variables → Actions में secret WATCH_PASS_416673140 बनाकर उसमें investor password डालें।",
-  "new": true
+  "new": false
  },
  "status": {
   "on": true,
@@ -507,8 +507,20 @@
  ],
  "secret": "WATCH_PASS_416673140",
  "note": "चालू / बंद समय अंदाज़ा है: investor login से EA नहीं दिखता, सिर्फ़ उसके trades और orders की हलचल। 3 घंटे कोई हलचल नहीं = बंद माना।",
- "scan_run": "https://github.com/ankushchhajed7-cmd/INVESTOR-ID/actions/runs/51394592654",
+ "scan_run": "https://github.com/ankushchhajed7-cmd/INVESTOR-ID/actions/runs/51462508022",
  "log": [
+  {
+   "at": 1798068111,
+   "when": "24 दिसंबर, सुबह 4:51",
+   "new": {
+    "opens": 0,
+    "closes": 0,
+    "pl": 0.0,
+    "placed": 0
+   },
+   "changes": 0,
+   "problem": "no_secret"
+  },
   {
    "at": 1798046938,
    "when": "23 दिसंबर, रात 10:58",
