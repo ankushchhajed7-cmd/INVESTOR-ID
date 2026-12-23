@@ -2,7 +2,7 @@
  "src": "scan",
  "ver": "1.09.3",
  "platform": "MT5",
- "scanned": "2026.12.22 20:36:23",
+ "scanned": "2026.12.23 00:49:37",
  "account": {
   "login": "***286",
   "server": "Exness-MT5Real39",
@@ -721,17 +721,17 @@
       },
       {
        "tf": "M5",
-       "cond": "Close > EMA50",
+       "cond": "EMA20 > EMA50",
        "mode": "ulta (reversal)",
-       "rule": "Close > EMA50 → SELL, warna BUY",
+       "rule": "EMA20 > EMA50 → SELL, warna BUY",
        "match_pct": 60.6,
        "n": 38
       },
       {
        "tf": "M5",
-       "cond": "EMA20 > EMA50",
+       "cond": "Close > EMA50",
        "mode": "ulta (reversal)",
-       "rule": "EMA20 > EMA50 → SELL, warna BUY",
+       "rule": "Close > EMA50 → SELL, warna BUY",
        "match_pct": 60.6,
        "n": 38
       },

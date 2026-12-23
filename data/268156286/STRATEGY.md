@@ -1,5 +1,5 @@
 # Strategy Scan (MT5) — ***286 (Exness-MT5Real39)
-Scan: 2026.12.22 20:36:23 UTC · history 2026.12.12 → 2026.12.21 · 71 trades · balance 163.69 USD
+Scan: 2026.12.23 00:49:37 UTC · history 2026.12.12 → 2026.12.21 · 71 trades · balance 163.69 USD
 
 > Ye sab trade history se nikala andaaza hai (EA ka asli code nahi). "pakka" = data se saaf dikh raha, "kamzor" = kam data.
 
@@ -86,8 +86,8 @@ PendingExpiryHours = 15.0
 - [M5] 20-candle high/low breakout → BUY, warna SELL — 100.0% (36 entries, trend)
 - [M15] 20-candle high/low breakout → BUY, warna SELL — 100.0% (35 entries, trend)
 - [H1] 20-candle high/low breakout → BUY, warna SELL — 100.0% (20 entries, trend)
-- [M5] Close > EMA50 → SELL, warna BUY — 60.6% (38 entries, ulta (reversal))
 - [M5] EMA20 > EMA50 → SELL, warna BUY — 60.6% (38 entries, ulta (reversal))
+- [M5] Close > EMA50 → SELL, warna BUY — 60.6% (38 entries, ulta (reversal))
 - [M15] Close > EMA20 → SELL, warna BUY — 60.6% (38 entries, ulta (reversal))
 **RSI14 entry par:** M5 BUY med 50.0 (18.4–78.8), SELL med 52.9 (23.2–66.1); M15 BUY med 47.3 (23.0–75.3), SELL med 50.9 (19.9–68.0); H1 BUY med 47.0 (21.6–69.0), SELL med 46.6 (34.8–67.6)
 **Entries ghante ke hisaab se (IST):** 0:00=3, 1:00=2, 4:00=1, 5:00=3, 7:00=2, 8:00=2, 10:00=3, 11:00=3, 12:00=2, 13:00=1, 14:00=2, 15:00=3, 16:00=2, 17:00=1, 18:00=1, 19:00=1, 20:00=4, 21:00=1, 23:00=1
