@@ -2,7 +2,7 @@
  "src": "scan",
  "ver": "1.09.3",
  "platform": "MT5",
- "scanned": "2026.12.23 09:08:48",
+ "scanned": "2026.12.24 15:56:13",
  "account": {
   "login": "***286",
   "server": "Exness-MT5Real39",
@@ -338,9 +338,9 @@
       },
       {
        "tf": "M5",
-       "cond": "Close > EMA20",
+       "cond": "RSI14 > 50",
        "mode": "ulta (reversal)",
-       "rule": "Close > EMA20 → SELL, warna BUY",
+       "rule": "RSI14 > 50 → SELL, warna BUY",
        "match_pct": 85.7,
        "n": 35
       }
