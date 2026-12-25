@@ -2,27 +2,31 @@
  "ver": "1.17.1",
  "account": "***286",
  "mode": "scan",
- "checked_at": 1798147807,
- "checked": "25 दिसंबर, दोपहर 3:00",
+ "checked_at": 1798166509,
+ "checked": "25 दिसंबर, सुबह 8:11",
  "has_new": false,
- "problem": null,
+ "problem": {
+  "key": "scan_error",
+  "txt": "आज की जाँच पूरी नहीं हुई (MT5 install / setup me dikkat — run log dekho)। अगली बार फिर कोशिश होगी।",
+  "new": true
+ },
  "status": {
   "on": false,
   "open": 0,
   "pending": 0,
   "last": "21 दिसंबर, रात 10:01",
-  "txt": "⚪ EA रुका हुआ लगता है — आख़िरी हलचल 21 दिसंबर, रात 10:01 (कोई trade या order खुला नहीं)"
+  "txt": "⚪ EA रुका हुआ लगता है — आख़िरी हलचल 21 दिसंबर, रात 10:01 (कोई trade या order खुला नहीं) (पिछली सफल जाँच के हिसाब से)"
  },
  "new": {
   "opens": 0,
   "closes": 0,
-  "pl": 0,
+  "pl": 0.0,
   "placed": 0
  },
  "changes": [],
  "items": [
-  "⚪ EA रुका हुआ लगता है — आख़िरी हलचल 21 दिसंबर, रात 10:01 (कोई trade या order खुला नहीं)",
-  "पिछली जाँच के बाद कोई नया trade या order नहीं।",
+  "⚠️ आज की जाँच पूरी नहीं हुई (MT5 install / setup me dikkat — run log dekho)। अगली बार फिर कोशिश होगी।",
+  "⚪ EA रुका हुआ लगता है — आख़िरी हलचल 21 दिसंबर, रात 10:01 (कोई trade या order खुला नहीं) (पिछली सफल जाँच के हिसाब से)",
   "📅 21 दिसंबर: 4 trade खुले, 4 बंद (−$5.27), 17 order लगे · चालू (IST): 00:00–04:03, 10:30–15:30, 19:00–19:00, 22:01–22:01"
  ],
  "days": [
@@ -551,8 +555,20 @@
  ],
  "secret": "WATCH_PASS_268156286",
  "note": "चालू / बंद समय अंदाज़ा है: investor login से EA नहीं दिखता, सिर्फ़ उसके trades और orders की हलचल। 3 घंटे कोई हलचल नहीं = बंद माना।",
- "scan_run": "https://github.com/ankushchhajed7-cmd/INVESTOR-ID/actions/runs/51669349410",
+ "scan_run": "https://github.com/ankushchhajed7-cmd/INVESTOR-ID/actions/runs/51711161670",
  "log": [
+  {
+   "at": 1798166509,
+   "when": "25 दिसंबर, सुबह 8:11",
+   "new": {
+    "opens": 0,
+    "closes": 0,
+    "pl": 0.0,
+    "placed": 0
+   },
+   "changes": 0,
+   "problem": "scan_error"
+  },
   {
    "at": 1798147807,
    "when": "25 दिसंबर, दोपहर 3:00",

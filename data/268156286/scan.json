@@ -1,7 +1,7 @@
 {
- "state": "done",
- "stage": "done",
- "msg": "71 trades, 4 EA group",
- "at": 1798147807,
- "run": "https://github.com/ankushchhajed7-cmd/INVESTOR-ID/actions/runs/51669349410"
+ "state": "error",
+ "stage": "setup",
+ "msg": "MT5 install / setup me dikkat \u2014 run log dekho",
+ "at": 1798166509,
+ "run": "https://github.com/ankushchhajed7-cmd/INVESTOR-ID/actions/runs/51711161670"
 }
