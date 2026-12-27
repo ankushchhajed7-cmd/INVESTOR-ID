@@ -9,6 +9,8 @@
 # v1.18 (23 Dec 2026, user: "आप इसको कंटिन्यू ऑनलाइन वॉच करेंगे तो थोड़ा सा ज़्यादा डिटेल में ध्यान में आएगा"):
 #   cron ab har 2 ghante. Har khate ki apni ghadi watch.json "hours_utc" me (na ho to purane 2,8,14,20 UTC = 8 AM, 2 PM, 8 PM, 2 AM IST).
 #   "cycles": true wale khate ke liye har scan ke baad scripts/cycle_log.py (hedge chakra log: cycles.json + CYCLES.md).
+# v1.19 (27 Dec 2026, user: "आप उसको पर्सनली मैनेज कर सकते हो क्या? ... वीपीएस पे से आप चेक कर सकते हो किस तरह से चल रहा है"):
+#   watch.json me "perf": {...} wale khate ke liye har scan ke baad scripts/ea_perf.py (us EA ka hisaab: perf.json + PERF.md).
 name: Daily Watch
 on:
   schedule:
@@ -166,8 +168,10 @@ jobs:
         run: |
           case "$IW_LOGIN" in ''|*[!0-9]*) echo "login galat"; exit 1;; esac
           python3 scripts/daily_watch.py "data/$IW_LOGIN" --mode ea
+          python3 scripts/ea_perf.py "data/$IW_LOGIN" || echo "ea_perf nahi chala"
           git config user.name "daily-watch"; git config user.email "daily-watch@users.noreply.github.com"
           git add "data/$IW_LOGIN/daily.json" "data/$IW_LOGIN/watch_state.json"
+          for f in perf.json PERF.md perf_deals.json; do [ -f "data/$IW_LOGIN/$f" ] && git add "data/$IW_LOGIN/$f"; done
           if git diff --cached --quiet; then exit 0; fi
           git commit -q -m "daily $IW_LOGIN $(date -u +%d%b-%H:%M)"
           for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((i*5)); done
