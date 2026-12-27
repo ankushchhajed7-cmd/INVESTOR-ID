@@ -31,6 +31,42 @@
    ],
    "cycles": true,
    "note": "NEXORA v1.6 copy account, har 2 ghante + hedge chakra log"
+  },
+  {
+   "login": "434151546",
+   "server": "Exness-MT5Trial7",
+   "platform": "MT5",
+   "installer": "",
+   "on": true,
+   "added": "2026-12-27",
+   "hours_utc": [
+    2,
+    6,
+    10,
+    14,
+    18,
+    22
+   ],
+   "note": "AMC BTC (AMCBTC v1.00, BTCUSDm) DEMO khata — har 4 ghante hisaab (PERF.md)",
+   "perf": {
+    "name": "AMC BTC",
+    "magics": [
+     271227,
+     271228,
+     271229
+    ],
+    "tf_names": {
+     "271227": "M15",
+     "271228": "M30",
+     "271229": "H1"
+    },
+    "symbol_prefix": "BTCUSD",
+    "since": "2026-12-26",
+    "max_dd_usd": 60,
+    "day_loss_usd": 5,
+    "max_open": 3,
+    "big_loss_usd": 1.5
+   }
   }
  ]
 }
