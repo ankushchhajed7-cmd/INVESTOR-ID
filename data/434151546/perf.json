@@ -1,89 +1,53 @@
 {
  "name": "AMC BTC",
  "since": "2026-12-26",
- "trades": 7,
+ "trades": 13,
  "wins": 4,
- "losses": 3,
- "win_pct": 57.14,
- "net": 0.89,
+ "losses": 9,
+ "win_pct": 30.77,
+ "net": -5.11,
  "gross_win": 3.19,
- "gross_loss": 2.3,
- "profit_factor": 1.39,
+ "gross_loss": 8.3,
+ "profit_factor": 0.38,
  "avg_win": 0.8,
- "avg_loss": -0.77,
+ "avg_loss": -0.92,
  "best": 1.08,
  "worst": -1.0,
- "max_dd_closed": 1.3,
- "max_dd_at": "2026.12.27 17:59:09",
- "dd_now_closed": 1.3,
+ "max_dd_closed": 7.3,
+ "max_dd_at": "2026.12.27 23:35:49",
+ "dd_now_closed": 7.3,
  "open": 0,
  "floating": 0.0,
- "equity_dd_now": 1.3,
- "worst_equity_dd": 1.3,
- "today": "2026.12.27",
- "today_net": 1.89,
+ "equity_dd_now": 7.3,
+ "worst_equity_dd": 7.3,
+ "today": "2026.12.28",
+ "today_net": 0.0,
  "days": {
   "2026.12.26": -1.0,
-  "2026.12.27": 1.89
+  "2026.12.27": -4.11
  },
  "per_tf": {
   "M15": {
-   "n": 4,
-   "win_pct": 50.0,
-   "net": -0.9
+   "n": 7,
+   "win_pct": 28.57,
+   "net": -3.9
   },
   "H1": {
-   "n": 1,
-   "win_pct": 100.0,
-   "net": 1.01
-  },
-  "M30": {
    "n": 2,
    "win_pct": 50.0,
-   "net": 0.78
+   "net": 0.01
+  },
+  "M30": {
+   "n": 4,
+   "win_pct": 25.0,
+   "net": -1.22
   }
  },
  "reasons": {
-  "?": 7
+  "?": 13
  },
- "loss_streak_max": 2,
+ "loss_streak_max": 8,
  "last": [
-  {
-   "pos": 4720651925,
-   "open": "2026.12.26 21:25:21",
-   "close": "2026.12.26 21:25:21",
-   "side": "SELL",
-   "vol": 0.01,
-   "in": null,
-   "out": 49285.97,
-   "net": -1.0,
-   "reason": "",
-   "tf": "M15"
-  },
-  {
-   "pos": 4721351959,
-   "open": "2026.12.27 07:12:46",
-   "close": "2026.12.27 07:12:46",
-   "side": "BUY",
-   "vol": 0.01,
-   "in": null,
-   "out": 49480.97,
-   "net": 0.48,
-   "reason": "",
-   "tf": "M15"
-  },
-  {
-   "pos": 4721498272,
-   "open": "2026.12.27 08:25:05",
-   "close": "2026.12.27 08:25:05",
-   "side": "BUY",
-   "vol": 0.01,
-   "in": null,
-   "out": 49762.74,
-   "net": 0.62,
-   "reason": "",
-   "tf": "M15"
-  },
   {
    "pos": 4721500022,
    "open": "2026.12.27 08:25:12",
@@ -131,9 +95,83 @@
    "net": -1.0,
    "reason": "",
    "tf": "M15"
+  },
+  {
+   "pos": 4723046469,
+   "open": "2026.12.27 23:10:10",
+   "close": "2026.12.27 23:10:10",
+   "side": "SELL",
+   "vol": 0.01,
+   "in": null,
+   "out": 49307.46,
+   "net": -1.0,
+   "reason": "",
+   "tf": "M15"
+  },
+  {
+   "pos": 4723046645,
+   "open": "2026.12.27 23:10:14",
+   "close": "2026.12.27 23:10:14",
+   "side": "SELL",
+   "vol": 0.01,
+   "in": null,
+   "out": 49317.98,
+   "net": -1.0,
+   "reason": "",
+   "tf": "M30"
+  },
+  {
+   "pos": 4723060380,
+   "open": "2026.12.27 23:13:26",
+   "close": "2026.12.27 23:13:26",
+   "side": "SELL",
+   "vol": 0.01,
+   "in": null,
+   "out": 49193.35,
+   "net": -1.0,
+   "reason": "",
+   "tf": "M15"
+  },
+  {
+   "pos": 4723127461,
+   "open": "2026.12.27 23:35:49",
+   "close": "2026.12.27 23:35:49",
+   "side": "SELL",
+   "vol": 0.01,
+   "in": null,
+   "out": 49011.89,
+   "net": -1.0,
+   "reason": "",
+   "tf": "M15"
+  },
+  {
+   "pos": 4723127462,
+   "open": "2026.12.27 23:35:49",
+   "close": "2026.12.27 23:35:49",
+   "side": "SELL",
+   "vol": 0.01,
+   "in": null,
+   "out": 49011.89,
+   "net": -1.0,
+   "reason": "",
+   "tf": "H1"
+  },
+  {
+   "pos": 4723127463,
+   "open": "2026.12.27 23:35:49",
+   "close": "2026.12.27 23:35:49",
+   "side": "SELL",
+   "vol": 0.01,
+   "in": null,
+   "out": 49011.89,
+   "net": -1.0,
+   "reason": "",
+   "tf": "M30"
   }
  ],
- "warnings": [],
- "updated_ist": "28 Dec 2026, 12:29 AM",
- "data_from": "2026.12.27 18:59:32"
+ "warnings": [
+  "Lagatar 8 haar"
+ ],
+ "updated_ist": "28 Dec 2026, 05:35 AM",
+ "data_from": "2026.12.28 00:05:28"
 }
