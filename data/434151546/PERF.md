@@ -1,6 +1,6 @@
 # AMC BTC — hisaab (khata ***546)
 
-Taaza: 28 Dec 2026, 12:38 PM IST · shuru: 2026-12-26 · sirf is EA ke magic number ki trades (MT5 history se).
+Taaza: 29 Dec 2026, 12:47 AM IST · shuru: 2026-12-26 · sirf is EA ke magic number ki trades (MT5 history se).
 
 | | |
 |---|---|
