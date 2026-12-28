@@ -2,46 +2,48 @@
  "ver": "1.17.1",
  "account": "***546",
  "mode": "ea",
- "checked_at": 1798416348,
- "checked": "28 दिसंबर, सुबह 5:35",
+ "checked_at": 1798441698,
+ "checked": "28 दिसंबर, दोपहर 12:38",
  "has_new": true,
  "problem": null,
  "status": {
   "on": true,
   "open": 0,
-  "pending": 6,
-  "last": "28 दिसंबर, सुबह 5:30",
-  "txt": "🟢 EA चालू लगता है — 6 pending order लगे"
+  "pending": 3,
+  "last": "28 दिसंबर, सुबह 7:58",
+  "txt": "🟢 EA चालू लगता है — 3 pending order लगे"
  },
  "new": {
-  "opens": 6,
-  "closes": 6,
-  "pl": -6.0,
-  "placed": 14
+  "opens": 3,
+  "closes": 3,
+  "pl": 0.42,
+  "placed": 3
  },
  "changes": [
-  "🕒 magic 271227 ने नए समय पर entry ली: 4:00, 5:00 IST"
+  "🕒 magic 271227 ने नए समय पर entry ली: 7:00 IST",
+  "🕒 magic 271228 ने नए समय पर entry ली: 7:00 IST"
  ],
  "items": [
-  "🟢 EA चालू लगता है — 6 pending order लगे",
-  "📈 पिछली जाँच के बाद: 6 नए trade खुले, 6 बंद (−$6.00), 14 pending order लगे",
-  "🕒 magic 271227 ने नए समय पर entry ली: 4:00, 5:00 IST",
-  "📅 28 दिसंबर: 6 trade खुले, 6 बंद (−$6.00), 14 order लगे · चालू (IST): 02:15–05:30"
+  "🟢 EA चालू लगता है — 3 pending order लगे",
+  "📈 पिछली जाँच के बाद: 3 नए trade खुले, 3 बंद (+$0.42), 3 pending order लगे",
+  "🕒 magic 271227 ने नए समय पर entry ली: 7:00 IST",
+  "🕒 magic 271228 ने नए समय पर entry ली: 7:00 IST",
+  "📅 28 दिसंबर: 9 trade खुले, 9 बंद (−$5.58), 18 order लगे · चालू (IST): 02:15–07:58"
  ],
  "days": [
   {
    "date": "2026-12-28",
-   "opens": 6,
-   "closes": 6,
-   "pl": -6.0,
-   "placed": 14,
-   "cancelled": 8,
+   "opens": 9,
+   "closes": 9,
+   "pl": -5.58,
+   "placed": 18,
+   "cancelled": 12,
    "first": "02:15",
-   "last": "05:30",
+   "last": "07:58",
    "on": [
     [
      "02:15",
-     "05:30"
+     "07:58"
     ]
    ],
    "off": [],
@@ -588,6 +590,18 @@
  "note": "चालू / बंद समय अंदाज़ा है: investor login से EA नहीं दिखता, सिर्फ़ उसके trades और orders की हलचल। 3 घंटे कोई हलचल नहीं = बंद माना।",
  "scan_run": "",
  "log": [
+  {
+   "at": 1798441698,
+   "when": "28 दिसंबर, दोपहर 12:38",
+   "new": {
+    "opens": 3,
+    "closes": 3,
+    "pl": 0.42,
+    "placed": 3
+   },
+   "changes": 2,
+   "problem": ""
+  },
   {
    "at": 1798416348,
    "when": "28 दिसंबर, सुबह 5:35",
