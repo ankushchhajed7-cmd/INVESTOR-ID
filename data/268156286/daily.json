@@ -2,34 +2,222 @@
  "ver": "1.17.1",
  "account": "***286",
  "mode": "scan",
- "checked_at": 1798166509,
- "checked": "25 दिसंबर, सुबह 8:11",
- "has_new": false,
- "problem": {
-  "key": "scan_error",
-  "txt": "आज की जाँच पूरी नहीं हुई (MT5 install / setup me dikkat — run log dekho)। अगली बार फिर कोशिश होगी।",
-  "new": true
- },
+ "checked_at": 1798514225,
+ "checked": "29 दिसंबर, सुबह 8:47",
+ "has_new": true,
+ "problem": null,
  "status": {
-  "on": false,
+  "on": true,
   "open": 0,
-  "pending": 0,
-  "last": "21 दिसंबर, रात 10:01",
-  "txt": "⚪ EA रुका हुआ लगता है — आख़िरी हलचल 21 दिसंबर, रात 10:01 (कोई trade या order खुला नहीं) (पिछली सफल जाँच के हिसाब से)"
+  "pending": 22,
+  "last": "29 दिसंबर, सुबह 8:30",
+  "txt": "🟢 EA चालू लगता है — 22 pending order लगे"
  },
  "new": {
-  "opens": 0,
-  "closes": 0,
-  "pl": 0.0,
-  "placed": 0
+  "opens": 23,
+  "closes": 23,
+  "pl": 11.05,
+  "placed": 69
  },
- "changes": [],
+ "changes": [
+  "🆕 नया EA हिस्सा: magic 985127 (Btc Combo)",
+  "🆕 नया EA हिस्सा: magic 98767 (Btc Cobo_Streagy 4)",
+  "🆕 नया EA हिस्सा: magic 98768 (expired [2026.12.27 08:19])",
+  "🆕 नया EA हिस्सा: magic 98770 (Btc Cobo_Streagy 2)",
+  "🆕 नया EA हिस्सा: magic 98771 (expired [2026.12.27 23:19])",
+  "🆕 नया EA हिस्सा: magic 98773 (Btc Cobo_Streagy 3)",
+  "🆕 नया EA हिस्सा: magic 98775 (expired [2026.12.27 13:19])",
+  "🆕 नया EA हिस्सा: magic 98776 (expired [2026.12.27 08:19])",
+  "🆕 नया EA हिस्सा: magic 98779 (Btc Cobo_Streagy 5)",
+  "🆕 नया EA हिस्सा: magic 98780 (expired [2026.12.29 00:19])",
+  "🆕 नया comment / strategy नाम: Btc Cobo_Streagy 10",
+  "🆕 नया comment / strategy नाम: Btc Cobo_Streagy 6",
+  "🆕 नया comment / strategy नाम: Btc Cobo_Streagy 7",
+  "🆕 नया comment / strategy नाम: Btc Cobo_Streagy 8",
+  "🆕 नया comment / strategy नाम: Btc Cobo_Streagy 9",
+  "🆕 नया comment / strategy नाम: expired [2026.12.27 19:00]",
+  "🆕 नया comment / strategy नाम: expired [2026.12.28 09:00]",
+  "🆕 नया comment / strategy नाम: expired [2026.12.28 09:15]",
+  "🆕 नया comment / strategy नाम: expired [2026.12.28 09:20]",
+  "🆕 नया comment / strategy नाम: expired [2026.12.28 14:00]",
+  "🆕 नया comment / strategy नाम: expired [2026.12.28 17:30]",
+  "▶️ EA फिर चालू हुआ"
+ ],
  "items": [
-  "⚠️ आज की जाँच पूरी नहीं हुई (MT5 install / setup me dikkat — run log dekho)। अगली बार फिर कोशिश होगी।",
-  "⚪ EA रुका हुआ लगता है — आख़िरी हलचल 21 दिसंबर, रात 10:01 (कोई trade या order खुला नहीं) (पिछली सफल जाँच के हिसाब से)",
-  "📅 21 दिसंबर: 4 trade खुले, 4 बंद (−$5.27), 17 order लगे · चालू (IST): 00:00–04:03, 10:30–15:30, 19:00–19:00, 22:01–22:01"
+  "🟢 EA चालू लगता है — 22 pending order लगे",
+  "📈 पिछली जाँच के बाद: 23 नए trade खुले, 23 बंद (+$11.05), 69 pending order लगे",
+  "🆕 नया EA हिस्सा: magic 985127 (Btc Combo)",
+  "🆕 नया EA हिस्सा: magic 98767 (Btc Cobo_Streagy 4)",
+  "🆕 नया EA हिस्सा: magic 98768 (expired [2026.12.27 08:19])",
+  "🆕 नया EA हिस्सा: magic 98770 (Btc Cobo_Streagy 2)",
+  "🆕 नया EA हिस्सा: magic 98771 (expired [2026.12.27 23:19])",
+  "🆕 नया EA हिस्सा: magic 98773 (Btc Cobo_Streagy 3)",
+  "🆕 नया EA हिस्सा: magic 98775 (expired [2026.12.27 13:19])",
+  "🆕 नया EA हिस्सा: magic 98776 (expired [2026.12.27 08:19])",
+  "🆕 नया EA हिस्सा: magic 98779 (Btc Cobo_Streagy 5)",
+  "🆕 नया EA हिस्सा: magic 98780 (expired [2026.12.29 00:19])",
+  "🆕 नया comment / strategy नाम: Btc Cobo_Streagy 10",
+  "🆕 नया comment / strategy नाम: Btc Cobo_Streagy 6",
+  "🆕 नया comment / strategy नाम: Btc Cobo_Streagy 7",
+  "🆕 नया comment / strategy नाम: Btc Cobo_Streagy 8",
+  "🆕 नया comment / strategy नाम: Btc Cobo_Streagy 9",
+  "🆕 नया comment / strategy नाम: expired [2026.12.27 19:00]",
+  "🆕 नया comment / strategy नाम: expired [2026.12.28 09:00]",
+  "🆕 नया comment / strategy नाम: expired [2026.12.28 09:15]",
+  "🆕 नया comment / strategy नाम: expired [2026.12.28 09:20]",
+  "🆕 नया comment / strategy नाम: expired [2026.12.28 14:00]",
+  "🆕 नया comment / strategy नाम: expired [2026.12.28 17:30]",
+  "▶️ EA फिर चालू हुआ",
+  "📅 29 दिसंबर: 4 trade खुले, 4 बंद (+$5.69), 8 order लगे · चालू (IST): 00:30–08:30"
  ],
  "days": [
+  {
+   "date": "2026-12-29",
+   "opens": 4,
+   "closes": 4,
+   "pl": 5.69,
+   "placed": 8,
+   "cancelled": 5,
+   "first": "00:30",
+   "last": "08:30",
+   "on": [
+    [
+     "00:30",
+     "08:30"
+    ]
+   ],
+   "off": [],
+   "magics": [
+    0,
+    98768,
+    98770,
+    98771,
+    98776,
+    98780,
+    985127
+   ],
+   "symbols": [
+    "BTCUSDm"
+   ],
+   "lots": [
+    0.04
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "opens": 11,
+   "closes": 11,
+   "pl": -0.58,
+   "placed": 23,
+   "cancelled": 11,
+   "first": "00:30",
+   "last": "23:30",
+   "on": [
+    [
+     "00:30",
+     "08:00"
+    ],
+    [
+     "14:30",
+     "14:50"
+    ],
+    [
+     "18:30",
+     "23:30"
+    ]
+   ],
+   "off": [
+    [
+     "08:00",
+     "14:30"
+    ],
+    [
+     "14:50",
+     "18:30"
+    ]
+   ],
+   "magics": [
+    0,
+    98768,
+    98771,
+    98773,
+    98775,
+    98776,
+    98779,
+    98780,
+    985127
+   ],
+   "symbols": [
+    "BTCUSDm"
+   ],
+   "lots": [
+    0.04
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "opens": 8,
+   "closes": 8,
+   "pl": 5.94,
+   "placed": 22,
+   "cancelled": 8,
+   "first": "01:30",
+   "last": "23:45",
+   "on": [
+    [
+     "01:30",
+     "23:45"
+    ]
+   ],
+   "off": [],
+   "magics": [
+    0,
+    98767,
+    98768,
+    98775,
+    98776,
+    985127
+   ],
+   "symbols": [
+    "BTCUSDm"
+   ],
+   "lots": [
+    0.04
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "opens": 0,
+   "closes": 0,
+   "pl": 0,
+   "placed": 16,
+   "cancelled": 0,
+   "first": "22:49",
+   "last": "23:00",
+   "on": [
+    [
+     "22:49",
+     "23:00"
+    ]
+   ],
+   "off": [],
+   "magics": [
+    98767,
+    98768,
+    98770,
+    98771,
+    98773,
+    98775,
+    98776,
+    98779,
+    98780,
+    985127
+   ],
+   "symbols": [
+    "BTCUSDm"
+   ],
+   "lots": []
+  },
   {
    "date": "2026-12-21",
    "opens": 4,
@@ -555,8 +743,20 @@
  ],
  "secret": "WATCH_PASS_268156286",
  "note": "चालू / बंद समय अंदाज़ा है: investor login से EA नहीं दिखता, सिर्फ़ उसके trades और orders की हलचल। 3 घंटे कोई हलचल नहीं = बंद माना।",
- "scan_run": "https://github.com/ankushchhajed7-cmd/INVESTOR-ID/actions/runs/51711161670",
+ "scan_run": "https://github.com/ankushchhajed7-cmd/INVESTOR-ID/actions/runs/52438278144",
  "log": [
+  {
+   "at": 1798514225,
+   "when": "29 दिसंबर, सुबह 8:47",
+   "new": {
+    "opens": 23,
+    "closes": 23,
+    "pl": 11.05,
+    "placed": 69
+   },
+   "changes": 22,
+   "problem": ""
+  },
   {
    "at": 1798166509,
    "when": "25 दिसंबर, सुबह 8:11",

@@ -1,7 +1,7 @@
 {
- "at": 1798147807,
- "deals_max": 309430487,
- "orders_max": 317011157,
+ "at": 1798514225,
+ "deals_max": 315110061,
+ "orders_max": 322799141,
  "magics": [
   "0",
   "222244",
@@ -13,12 +13,32 @@
   "44454",
   "44455",
   "44458",
-  "44459"
+  "44459",
+  "985127",
+  "98767",
+  "98768",
+  "98770",
+  "98771",
+  "98773",
+  "98775",
+  "98776",
+  "98779",
+  "98780"
  ],
  "symbols": [
   "BTCUSDm"
  ],
  "comments": [
+  "Btc Cobo_Streagy 10",
+  "Btc Cobo_Streagy 2",
+  "Btc Cobo_Streagy 3",
+  "Btc Cobo_Streagy 4",
+  "Btc Cobo_Streagy 5",
+  "Btc Cobo_Streagy 6",
+  "Btc Cobo_Streagy 7",
+  "Btc Cobo_Streagy 8",
+  "Btc Cobo_Streagy 9",
+  "Btc Combo",
   "Rk Combo",
   "Rk Combo2_Hunter",
   "Rk Combo2_Lancer",
@@ -100,7 +120,17 @@
   "expired [2026.12.21 08:30]",
   "expired [2026.12.21 09:30]",
   "expired [2026.12.21 10:00]",
-  "expired [2026.12.21 13:30]"
+  "expired [2026.12.21 13:30]",
+  "expired [2026.12.27 08:19]",
+  "expired [2026.12.27 13:19]",
+  "expired [2026.12.27 19:00]",
+  "expired [2026.12.27 23:19]",
+  "expired [2026.12.28 09:00]",
+  "expired [2026.12.28 09:15]",
+  "expired [2026.12.28 09:20]",
+  "expired [2026.12.28 14:00]",
+  "expired [2026.12.28 17:30]",
+  "expired [2026.12.29 00:19]"
  ],
  "lots": {
   "222244": [
@@ -129,6 +159,27 @@
   ],
   "44450": [
    0.01
+  ],
+  "98776": [
+   0.04
+  ],
+  "98768": [
+   0.04
+  ],
+  "985127": [
+   0.04
+  ],
+  "98775": [
+   0.04
+  ],
+  "98780": [
+   0.04
+  ],
+  "98779": [
+   0.04
+  ],
+  "98771": [
+   0.04
   ]
  },
  "hours": {
@@ -200,6 +251,38 @@
    4,
    6,
    14
+  ],
+  "98776": [
+   2,
+   5,
+   7,
+   13,
+   23
+  ],
+  "98768": [
+   5,
+   7,
+   13,
+   23
+  ],
+  "985127": [
+   4,
+   5,
+   7,
+   13,
+   23
+  ],
+  "98775": [
+   7
+  ],
+  "98780": [
+   7
+  ],
+  "98779": [
+   7
+  ],
+  "98771": [
+   7
   ]
  },
  "inputs": {
@@ -242,19 +325,19 @@
    "cm": "Rk Combo#_Lancer",
    "trades": 18
   },
-  "44454": {
+  "98776": {
    "inputs": {
-    "Timeframe": "M15",
+    "Timeframe": "M5",
     "EntryRule": "M5: 20-candle high/low breakout → BUY, warna SELL",
-    "StartLot": 0.01,
+    "StartLot": 0.04,
     "SLPoints": 20000.0,
-    "PendingDistancePoints": 288877.0,
-    "PendingExpiryHours": 20.0,
-    "_time": "00:00–21:59"
+    "PendingDistancePoints": 72249.0,
+    "PendingExpiryHours": 15.0,
+    "_time": "22:00–09:59"
    },
-   "cm": "Rk Combo#_Phantom",
-   "trades": 3
+   "cm": "Btc Cobo_Streagy #",
+   "trades": 7
   }
  },
- "on": false
+ "on": true
 }
