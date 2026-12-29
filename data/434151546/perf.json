@@ -20,8 +20,8 @@
  "floating": 0.0,
  "equity_dd_now": 6.88,
  "worst_equity_dd": 7.3,
- "today": "2026.12.28",
- "today_net": 0.42,
+ "today": "2026.12.29",
+ "today_net": 0.0,
  "days": {
   "2026.12.26": -1.0,
   "2026.12.27": -4.11,
@@ -173,6 +173,6 @@
  "warnings": [
   "Lagatar 8 haar"
  ],
- "updated_ist": "29 Dec 2026, 12:47 AM",
+ "updated_ist": "29 Dec 2026, 08:36 AM",
  "data_from": "2026.12.28 07:51:34"
 }
