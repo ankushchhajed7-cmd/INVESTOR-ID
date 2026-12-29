@@ -1,5 +1,6 @@
 # EA compile check (bina VPS): GitHub Windows machine par MT5 MetaEditor se .mq5 compile karke errors/warnings dikhata hai.
 # Claude naye EA ko VPS par bhejne se pehle yahan compile karke check karta hai.
+# 29 Dec 2026: bani hui .ex5 (asli naam se) artifact "ex5" me milti hai - VPS dheema ho to wahi samusignal/vps-ea me rakho (Helper sirf copy karta hai).
 name: Compile MQ5
 run-name: Compile ${{ inputs.path }}
 on:
@@ -58,7 +59,7 @@ jobs:
           New-Item -ItemType Directory -Force -Path $dst | Out-Null
           $src = Join-Path "$env:GITHUB_WORKSPACE\src" $env:SRC_PATH
           if (-not (Test-Path -LiteralPath $src)) { Write-Host "::error::File nahi mili: $src"; exit 1 }
-          $file = Join-Path $dst 'ea.mq5'
+          $file = Join-Path $dst (Split-Path $env:SRC_PATH -Leaf)
           Copy-Item -LiteralPath $src -Destination $file -Force
           $log = Join-Path $dst 'ea.log'
           Start-Process -FilePath $me.FullName -ArgumentList @('/portable', "/compile:`"$file`"", "/log:`"$log`"") -Wait
@@ -67,6 +68,42 @@ jobs:
           $txt = Get-Content -LiteralPath $log -Encoding Unicode -ErrorAction SilentlyContinue
           if (-not $txt) { $txt = Get-Content -LiteralPath $log -ErrorAction SilentlyContinue }
           $txt | ForEach-Object { Write-Host $_ }
-          $ex5 = Test-Path (Join-Path $dst 'ea.ex5')
+          $exf = [IO.Path]::ChangeExtension($file, '.ex5')
+          $ex5 = Test-Path -LiteralPath $exf
           Write-Host "EX5 bana: $ex5"
           if (-not $ex5 -or ($txt -match ' error ')) { Write-Host '::error::Compile FAIL'; exit 1 }
+          $out = Join-Path $env:GITHUB_WORKSPACE 'out'
+          New-Item -ItemType Directory -Force -Path $out | Out-Null
+          Copy-Item -LiteralPath $exf -Destination $out -Force
+          $h = (Get-FileHash -LiteralPath $exf -Algorithm SHA256).Hash
+          Write-Host "EX5 SHA256: $h  bytes: $((Get-Item -LiteralPath $exf).Length)  MetaEditor: $($me.VersionInfo.FileVersion)"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ex5
+          path: out/*.ex5
+          if-no-files-found: error
+          retention-days: 14
+  # bani hui .ex5 isi repo ki branch "ex5-build" par (sirf aakhri build; main ko nahi chhuta)
+  publish:
+    needs: compile
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/download-artifact@v4
+        with:
+          name: ex5
+          path: ${{ runner.temp }}/ex5
+      - name: ex5-build branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan ex5-build
+          git rm -rfq --cached . ; git clean -fdxq
+          cp "$RUNNER_TEMP"/ex5/*.ex5 .
+          sha256sum *.ex5 | tee SHA256SUMS
+          git add -A && git commit -qm "ex5 build" && git push -f origin ex5-build
