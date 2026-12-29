@@ -1,5 +1,5 @@
 # Strategy Scan (MT5) — ***286 (Exness-MT5Real39)
-Scan: 2026.12.29 03:17:04 UTC · history 2026.12.12 → 2026.12.28 · 94 trades · balance 174.74 USD
+Scan: 2026.12.29 21:32:47 UTC · history 2026.12.12 → 2026.12.28 · 94 trades · balance 174.74 USD
 
 > Ye sab trade history se nikala andaaza hai (EA ka asli code nahi). "pakka" = data se saaf dikh raha, "kamzor" = kam data.
 
@@ -139,15 +139,15 @@ PendingExpiryHours = 15.0
 | EA type | Pending order (BUY STOP, SELL STOP) | kamzor (kam data) |
 | Symbol | BTCUSDm (100% trades) | pakka |
 | Direction | BUY 5 / SELL 2 | pakka |
-| Entry kab | M5 candle khulte hi (77.8% entries candle ke pehle 10 sec me) | achha andaaza |
-| Trading time (IST) | 22:00–09:59 (entry wale ghante: 0, 4, 5, 8, 9, 22, 23) | achha andaaza |
+| Entry kab | M15 candle khulte hi (76.9% entries candle ke pehle 10 sec me) | achha andaaza |
+| Trading time (IST) | 18:00–10:59 (entry wale ghante: 0, 4, 5, 8, 9, 10, 18, 19, 22, 23) | achha andaaza |
 | Direction rule (andaaza) | 20-candle high/low breakout → BUY, warna SELL [M5] — 100.0% entries se match | achha andaaza |
-| Filter (andaaza) | BUY entries me 'Pichhli candle green' 80.0% (normal 47.4%) [M15] | kamzor (kam data) |
-| Filter (andaaza) | BUY entries me 'Close > EMA50' 80.0% (normal 56.4%) [M15] | kamzor (kam data) |
+| Filter (andaaza) | SELL entries me 'Pichhli candle green' 83.3% (normal 51.2%) [M5] | kamzor (kam data) |
+| Filter (andaaza) | BUY entries me 'Close > EMA50' 85.7% (normal 54.4%) [M15] | kamzor (kam data) |
 | Lot | Shuru 0.04 (min 0.04, max 0.04) | pakka |
 | SL | ≈ 20000.0 points (42.9% trades par SL) | kamzor (kam data) |
 | Trailing / BE | 33.3% SL-close profit me — trailing/breakeven lagta hai (median 2575.0 pts lock) | kamzor (kam data) |
-| Pending order | Market se ≈ 72249.0 points door; na lage to ~15.0 ghante me cancel/expire (fill 33.3%) | kamzor (kam data) |
+| Pending order | Market se ≈ 81910.0 points door; na lage to ~15.0 ghante me cancel/expire (fill 23.1%) | kamzor (kam data) |
 | Risk | Max 2 trade ek saath · sabse bada loss $-8.26 · closed DD $-13.86 | pakka |
 | Result | Net $2.29 · jeet 71.4% · PF 1.14 · 4.3 trade/din | pakka |
 
@@ -155,26 +155,29 @@ PendingExpiryHours = 15.0
 ```
 Symbol = BTCUSDm
 Magic = 98776
-Timeframe = M5
+Timeframe = M15
 EntryRule = M5: 20-candle high/low breakout → BUY, warna SELL
 StartLot = 0.04
 SLPoints = 20000.0
-PendingDistancePoints = 72249.0
+PendingDistancePoints = 81910.0
 PendingExpiryHours = 15.0
 ```
 **Direction rules (top match):**
-- [M5] 20-candle high/low breakout → BUY, warna SELL — 100.0% (9 entries, trend)
-- [M15] 20-candle high/low breakout → BUY, warna SELL — 100.0% (9 entries, trend)
-- [M5] Pichhli candle green → SELL, warna BUY — 70.0% (9 entries, ulta (reversal))
-- [M5] Pichhli 2 candle green → SELL, warna BUY — 67.5% (9 entries, ulta (reversal))
-- [M15] Pichhli 2 candle green → BUY, warna SELL — 67.5% (9 entries, trend)
-- [H1] EMA9 > EMA20 → BUY, warna SELL — 67.5% (9 entries, trend)
+- [M5] 20-candle high/low breakout → BUY, warna SELL — 100.0% (13 entries, trend)
+- [M15] 20-candle high/low breakout → BUY, warna SELL — 100.0% (13 entries, trend)
+- [H1] 20-candle high/low breakout → BUY, warna SELL — 100.0% (6 entries, trend)
+- [M5] Pichhli candle green → SELL, warna BUY — 70.2% (13 entries, ulta (reversal))
+- [M5] Pichhli 2 candle green → SELL, warna BUY — 69.0% (13 entries, ulta (reversal))
+- [M15] Close > EMA50 → BUY, warna SELL — 67.9% (13 entries, trend)
 **Filters (entries vs normal market):**
-- [M15] BUY: Pichhli candle green — entries me 80.0%, normal 47.4%
-- [M15] BUY: Close > EMA50 — entries me 80.0%, normal 56.4%
-**RSI14 entry par:** M5 BUY med 51.0 (43.7–71.4), SELL med 57.8 (37.8–62.0); M15 BUY med 53.8 (41.9–65.4), SELL med 54.1 (32.2–63.5); H1 BUY med 50.1 (47.1–64.5), SELL med 49.4 (32.3–64.9)
-**Entries ghante ke hisaab se (IST):** 0:00=1, 4:00=1, 5:00=1, 8:00=1, 9:00=1, 22:00=3, 23:00=1
-**Din:** Som=1, Shani=2, Ravi=6
+- [M5] SELL: Pichhli candle green — entries me 83.3%, normal 51.2%
+- [M15] BUY: Close > EMA50 — entries me 85.7%, normal 54.4%
+- [M15] BUY: Close > EMA200 — entries me 85.7%, normal 55.6%
+- [H1] BUY: Close > EMA50 — entries me 85.7%, normal 56.7%
+- [M5] SELL: Close > EMA50 — entries me 83.3%, normal 57.5%
+**RSI14 entry par:** M5 BUY med 56.8 (43.7–71.4), SELL med 58.4 (37.8–62.0); M15 BUY med 58.0 (41.9–65.4), SELL med 54.6 (32.2–63.5); H1 BUY med 50.1 (44.8–64.5), SELL med 49.4 (32.3–64.9)
+**Entries ghante ke hisaab se (IST):** 0:00=1, 4:00=1, 5:00=1, 8:00=1, 9:00=2, 10:00=1, 18:00=1, 19:00=1, 22:00=3, 23:00=1
+**Din:** Som=3, Mangal=2, Shani=2, Ravi=6
 
 Baaki chhote groups / manual trades: 29
 
