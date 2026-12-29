@@ -83,3 +83,27 @@ jobs:
           path: out/*.ex5
           if-no-files-found: error
           retention-days: 14
+  # bani hui .ex5 isi repo ki branch "ex5-build" par (sirf aakhri build; main ko nahi chhuta)
+  publish:
+    needs: compile
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/download-artifact@v4
+        with:
+          name: ex5
+          path: ${{ runner.temp }}/ex5
+      - name: ex5-build branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan ex5-build
+          git rm -rfq --cached . ; git clean -fdxq
+          cp "$RUNNER_TEMP"/ex5/*.ex5 .
+          sha256sum *.ex5 | tee SHA256SUMS
+          git add -A && git commit -qm "ex5 build" && git push -f origin ex5-build
