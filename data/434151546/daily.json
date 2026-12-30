@@ -2,8 +2,8 @@
  "ver": "1.17.1",
  "account": "***546",
  "mode": "scan",
- "checked_at": 1798632341,
- "checked": "30 दिसंबर, शाम 5:35",
+ "checked_at": 1798660041,
+ "checked": "31 दिसंबर, दोपहर 1:17",
  "has_new": false,
  "problem": {
   "key": "no_secret",
@@ -596,8 +596,20 @@
  ],
  "secret": "WATCH_PASS_434151546",
  "note": "चालू / बंद समय अंदाज़ा है: investor login से EA नहीं दिखता, सिर्फ़ उसके trades और orders की हलचल। 3 घंटे कोई हलचल नहीं = बंद माना।",
- "scan_run": "https://github.com/ankushchhajed7-cmd/INVESTOR-ID/actions/runs/52746223568",
+ "scan_run": "https://github.com/ankushchhajed7-cmd/INVESTOR-ID/actions/runs/52826752462",
  "log": [
+  {
+   "at": 1798660041,
+   "when": "31 दिसंबर, दोपहर 1:17",
+   "new": {
+    "opens": 0,
+    "closes": 0,
+    "pl": 0.0,
+    "placed": 0
+   },
+   "changes": 0,
+   "problem": "no_secret"
+  },
   {
    "at": 1798632341,
    "when": "30 दिसंबर, शाम 5:35",
