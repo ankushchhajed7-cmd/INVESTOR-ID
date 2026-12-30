@@ -1,7 +1,7 @@
 {
- "at": 1798579969,
+ "at": 1798599614,
  "deals_max": 315110061,
- "orders_max": 323637980,
+ "orders_max": 323720366,
  "magics": [
   "0",
   "222244",
@@ -138,7 +138,8 @@
   "expired [2026.12.29 05:30]",
   "expired [2026.12.29 14:00]",
   "expired [2026.12.29 19:00]",
-  "expired [2026.12.29 20:00]"
+  "expired [2026.12.29 20:00]",
+  "expired [2026.12.29 22:00]"
  ],
  "lots": {
   "222244": [
@@ -339,9 +340,9 @@
     "EntryRule": "M5: 20-candle high/low breakout → BUY, warna SELL",
     "StartLot": 0.04,
     "SLPoints": 20000.0,
-    "PendingDistancePoints": 81910.0,
+    "PendingDistancePoints": 77080.0,
     "PendingExpiryHours": 15.0,
-    "_time": "18:00–10:59"
+    "_time": "18:00–12:59"
    },
    "cm": "Btc Cobo_Streagy #",
    "trades": 7
