@@ -1,6 +1,6 @@
 # AMC BTC — hisaab (khata ***546)
 
-Taaza: 31 Dec 2026, 01:17 AM IST · shuru: 2026-12-26 · sirf is EA ke magic number ki trades (MT5 history se).
+Taaza: 01 Jan 2027, 05:18 AM IST · shuru: 2026-12-26 · sirf is EA ke magic number ki trades (MT5 history se).
 
 | | |
 |---|---|
@@ -12,7 +12,7 @@ Taaza: 31 Dec 2026, 01:17 AM IST · shuru: 2026-12-26 · sirf is EA ke magic num
 | Ausat jeet / haar | $0.52 / $-0.92 |
 | Max drawdown (band trades) | $7.3 |
 | Sabse buri girawat (khuli trade samet, scans me) | $7.3 |
-| Aaj (2026.12.30, server) | $0.0 |
+| Aaj (2026.12.31, server) | $0.0 |
 | Khuli trade | 0 (floating $0.0) |
 | Lagatar haar (sabse zyada) | 8 |
 
