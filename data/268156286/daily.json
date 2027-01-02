@@ -2,68 +2,182 @@
  "ver": "1.17.1",
  "account": "***286",
  "mode": "scan",
- "checked_at": 1798710685,
- "checked": "31 दिसंबर, दोपहर 3:21",
+ "checked_at": 1798904632,
+ "checked": "2 जनवरी, रात 9:13",
  "has_new": true,
  "problem": null,
  "status": {
   "on": true,
   "open": 0,
-  "pending": 18,
-  "last": "31 दिसंबर, दोपहर 3:00",
-  "txt": "🟢 EA चालू लगता है — 18 pending order लगे"
+  "pending": 13,
+  "last": "2 जनवरी, दोपहर 1:30",
+  "txt": "🟢 EA चालू लगता है — 13 pending order लगे"
  },
  "new": {
-  "opens": 26,
-  "closes": 26,
-  "pl": 50.71,
-  "placed": 31
+  "opens": 23,
+  "closes": 23,
+  "pl": -66.03,
+  "placed": 46
  },
  "changes": [
-  "🆕 नया comment / strategy नाम: expired [2026.12.30 04:00]",
-  "🆕 नया comment / strategy नाम: expired [2026.12.30 09:00]",
-  "🆕 नया comment / strategy नाम: expired [2026.12.30 10:05]",
-  "🆕 नया comment / strategy नाम: expired [2026.12.30 10:15]",
-  "🆕 नया comment / strategy नाम: expired [2026.12.30 13:15]",
-  "🆕 नया comment / strategy नाम: expired [2026.12.30 19:30]",
-  "🆕 नया comment / strategy नाम: expired [2026.12.30 21:00]",
-  "🆕 नया comment / strategy नाम: expired [2026.12.31 00:15]",
-  "🆕 नया comment / strategy नाम: expired [2026.12.31 01:00]",
-  "🆕 नया comment / strategy नाम: expired [2026.12.31 07:30]",
-  "🕒 magic 98776 ने नए समय पर entry ली: 3:00, 9:00 IST",
-  "🕒 magic 98768 ने नए समय पर entry ली: 3:00, 9:00 IST",
-  "🕒 magic 985127 ने नए समय पर entry ली: 3:00, 9:00, 10:00, 19:00 IST",
-  "✏️ magic 98776 — चालू समय (IST): 18:00–12:59 → 22:00–19:59 (अंदाज़ा)"
+  "🆕 नया comment / strategy नाम: expired [2026.12.31 15:00]",
+  "🆕 नया comment / strategy नाम: expired [2026.12.31 15:05]",
+  "🆕 नया comment / strategy नाम: expired [2026.12.31 19:30]",
+  "🆕 नया comment / strategy नाम: expired [2026.12.31 20:15]",
+  "🆕 नया comment / strategy नाम: expired [2026.12.31 22:00]",
+  "🆕 नया comment / strategy नाम: expired [2027.01.01 06:15]",
+  "🆕 नया comment / strategy नाम: expired [2027.01.01 11:15]",
+  "🆕 नया comment / strategy नाम: expired [2027.01.01 13:00]",
+  "🆕 नया comment / strategy नाम: expired [2027.01.01 16:15]",
+  "🆕 नया comment / strategy नाम: expired [2027.01.01 21:00]",
+  "🆕 नया comment / strategy नाम: expired [2027.01.01 22:00]",
+  "🆕 नया comment / strategy नाम: expired [2027.01.02 03:00]",
+  "🆕 नया comment / strategy नाम: expired [2027.01.02 04:15]",
+  "🆕 नया comment / strategy नाम: expired [2027.01.02 08:00]",
+  "🕒 magic 98776 ने नए समय पर entry ली: 20:00 IST",
+  "🕒 magic 98768 ने नए समय पर entry ली: 2:00, 20:00 IST",
+  "🕒 magic 985127 ने नए समय पर entry ली: 2:00, 20:00 IST",
+  "🕒 magic 98775 ने नए समय पर entry ली: 2:00, 3:00 IST",
+  "🕒 magic 98780 ने नए समय पर entry ली: 2:00, 3:00 IST",
+  "🕒 magic 98779 ने नए समय पर entry ली: 2:00, 3:00 IST"
  ],
  "items": [
-  "🟢 EA चालू लगता है — 18 pending order लगे",
-  "📈 पिछली जाँच के बाद: 26 नए trade खुले, 26 बंद (+$50.71), 31 pending order लगे",
-  "🆕 नया comment / strategy नाम: expired [2026.12.30 04:00]",
-  "🆕 नया comment / strategy नाम: expired [2026.12.30 09:00]",
-  "🆕 नया comment / strategy नाम: expired [2026.12.30 10:05]",
-  "🆕 नया comment / strategy नाम: expired [2026.12.30 10:15]",
-  "🆕 नया comment / strategy नाम: expired [2026.12.30 13:15]",
-  "🆕 नया comment / strategy नाम: expired [2026.12.30 19:30]",
-  "🆕 नया comment / strategy नाम: expired [2026.12.30 21:00]",
-  "🆕 नया comment / strategy नाम: expired [2026.12.31 00:15]",
-  "🆕 नया comment / strategy नाम: expired [2026.12.31 01:00]",
-  "🆕 नया comment / strategy नाम: expired [2026.12.31 07:30]",
-  "🕒 magic 98776 ने नए समय पर entry ली: 3:00, 9:00 IST",
-  "🕒 magic 98768 ने नए समय पर entry ली: 3:00, 9:00 IST",
-  "🕒 magic 985127 ने नए समय पर entry ली: 3:00, 9:00, 10:00, 19:00 IST",
-  "✏️ magic 98776 — चालू समय (IST): 18:00–12:59 → 22:00–19:59 (अंदाज़ा)",
-  "📅 31 दिसंबर: 16 trade खुले, 16 बंद (+$109.80), 14 order लगे · चालू (IST): 01:00–06:30, 12:30–15:00"
+  "🟢 EA चालू लगता है — 13 pending order लगे",
+  "📈 पिछली जाँच के बाद: 23 नए trade खुले, 23 बंद (−$66.03), 46 pending order लगे",
+  "🆕 नया comment / strategy नाम: expired [2026.12.31 15:00]",
+  "🆕 नया comment / strategy नाम: expired [2026.12.31 15:05]",
+  "🆕 नया comment / strategy नाम: expired [2026.12.31 19:30]",
+  "🆕 नया comment / strategy नाम: expired [2026.12.31 20:15]",
+  "🆕 नया comment / strategy नाम: expired [2026.12.31 22:00]",
+  "🆕 नया comment / strategy नाम: expired [2027.01.01 06:15]",
+  "🆕 नया comment / strategy नाम: expired [2027.01.01 11:15]",
+  "🆕 नया comment / strategy नाम: expired [2027.01.01 13:00]",
+  "🆕 नया comment / strategy नाम: expired [2027.01.01 16:15]",
+  "🆕 नया comment / strategy नाम: expired [2027.01.01 21:00]",
+  "🆕 नया comment / strategy नाम: expired [2027.01.01 22:00]",
+  "🆕 नया comment / strategy नाम: expired [2027.01.02 03:00]",
+  "🆕 नया comment / strategy नाम: expired [2027.01.02 04:15]",
+  "🆕 नया comment / strategy नाम: expired [2027.01.02 08:00]",
+  "🕒 magic 98776 ने नए समय पर entry ली: 20:00 IST",
+  "🕒 magic 98768 ने नए समय पर entry ली: 2:00, 20:00 IST",
+  "🕒 magic 985127 ने नए समय पर entry ली: 2:00, 20:00 IST",
+  "🕒 magic 98775 ने नए समय पर entry ली: 2:00, 3:00 IST",
+  "🕒 magic 98780 ने नए समय पर entry ली: 2:00, 3:00 IST",
+  "🕒 magic 98779 ने नए समय पर entry ली: 2:00, 3:00 IST",
+  "📅 2 जनवरी: 18 trade खुले, 18 बंद (−$61.56), 11 order लगे · चालू (IST): 01:30–03:30, 08:30–09:45, 13:30–13:30"
  ],
  "days": [
   {
-   "date": "2026-12-31",
-   "opens": 16,
-   "closes": 16,
-   "pl": 109.8,
-   "placed": 14,
+   "date": "2027-01-02",
+   "opens": 18,
+   "closes": 18,
+   "pl": -61.56,
+   "placed": 11,
    "cancelled": 7,
+   "first": "01:30",
+   "last": "13:30",
+   "on": [
+    [
+     "01:30",
+     "03:30"
+    ],
+    [
+     "08:30",
+     "09:45"
+    ],
+    [
+     "13:30",
+     "13:30"
+    ]
+   ],
+   "off": [
+    [
+     "03:30",
+     "08:30"
+    ],
+    [
+     "09:45",
+     "13:30"
+    ]
+   ],
+   "magics": [
+    0,
+    98767,
+    98768,
+    98771,
+    98775,
+    98776,
+    98779,
+    98780,
+    985127
+   ],
+   "symbols": [
+    "BTCUSDm"
+   ],
+   "lots": [
+    0.04
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "opens": 4,
+   "closes": 4,
+   "pl": -9.14,
+   "placed": 27,
+   "cancelled": 15,
    "first": "01:00",
-   "last": "15:00",
+   "last": "23:30",
+   "on": [
+    [
+     "01:00",
+     "07:30"
+    ],
+    [
+     "11:45",
+     "12:00"
+    ],
+    [
+     "16:45",
+     "23:30"
+    ]
+   ],
+   "off": [
+    [
+     "07:30",
+     "11:45"
+    ],
+    [
+     "12:00",
+     "16:45"
+    ]
+   ],
+   "magics": [
+    0,
+    98767,
+    98768,
+    98771,
+    98775,
+    98776,
+    98779,
+    98780,
+    985127
+   ],
+   "symbols": [
+    "BTCUSDm"
+   ],
+   "lots": [
+    0.04
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "opens": 17,
+   "closes": 17,
+   "pl": 114.47,
+   "placed": 22,
+   "cancelled": 13,
+   "first": "01:00",
+   "last": "21:00",
    "on": [
     [
      "01:00",
@@ -71,13 +185,21 @@
     ],
     [
      "12:30",
-     "15:00"
+     "16:30"
+    ],
+    [
+     "20:00",
+     "21:00"
     ]
    ],
    "off": [
     [
      "06:30",
      "12:30"
+    ],
+    [
+     "16:30",
+     "20:00"
     ]
    ],
    "magics": [
@@ -600,124 +722,24 @@
     0.01,
     0.02
    ]
-  },
-  {
-   "date": "2026-12-15",
-   "opens": 12,
-   "closes": 12,
-   "pl": -2.79,
-   "placed": 16,
-   "cancelled": 5,
-   "first": "00:30",
-   "last": "23:30",
-   "on": [
-    [
-     "00:30",
-     "00:30"
-    ],
-    [
-     "04:03",
-     "04:16"
-    ],
-    [
-     "07:30",
-     "20:00"
-    ],
-    [
-     "23:30",
-     "23:30"
-    ]
-   ],
-   "off": [
-    [
-     "00:30",
-     "04:03"
-    ],
-    [
-     "04:16",
-     "07:30"
-    ],
-    [
-     "20:00",
-     "23:30"
-    ]
-   ],
-   "magics": [
-    0,
-    44446,
-    44447,
-    44450,
-    44454,
-    44455,
-    44458,
-    44459,
-    222244
-   ],
-   "symbols": [
-    "BTCUSDm"
-   ],
-   "lots": [
-    0.01,
-    0.02
-   ]
-  },
-  {
-   "date": "2026-12-14",
-   "opens": 10,
-   "closes": 10,
-   "pl": 2.9,
-   "placed": 26,
-   "cancelled": 18,
-   "first": "02:10",
-   "last": "22:45",
-   "on": [
-    [
-     "02:10",
-     "13:56"
-    ],
-    [
-     "17:09",
-     "17:09"
-    ],
-    [
-     "20:35",
-     "22:45"
-    ]
-   ],
-   "off": [
-    [
-     "13:56",
-     "17:09"
-    ],
-    [
-     "17:09",
-     "20:35"
-    ]
-   ],
-   "magics": [
-    0,
-    44446,
-    44447,
-    44450,
-    44454,
-    44455,
-    44458,
-    44459,
-    222244
-   ],
-   "symbols": [
-    "BTCUSDm"
-   ],
-   "lots": [
-    0.01,
-    0.02
-   ]
   }
  ],
  "secret": "WATCH_PASS_268156286",
  "note": "चालू / बंद समय अंदाज़ा है: investor login से EA नहीं दिखता, सिर्फ़ उसके trades और orders की हलचल। 3 घंटे कोई हलचल नहीं = बंद माना।",
- "scan_run": "https://github.com/ankushchhajed7-cmd/INVESTOR-ID/actions/runs/52941426818",
+ "scan_run": "https://github.com/ankushchhajed7-cmd/INVESTOR-ID/actions/runs/53318540559",
  "log": [
+  {
+   "at": 1798904632,
+   "when": "2 जनवरी, रात 9:13",
+   "new": {
+    "opens": 23,
+    "closes": 23,
+    "pl": -66.03,
+    "placed": 46
+   },
+   "changes": 20,
+   "problem": ""
+  },
   {
    "at": 1798710685,
    "when": "31 दिसंबर, दोपहर 3:21",
